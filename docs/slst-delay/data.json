@@ -183,15 +183,6 @@
     "level": "sl3,///3"
   },
   {
-    "md5": "28950057e9b94ed4c72f0f6ff1b262a8",
-    "sha256": "bc743f17af1fb55ef8de26d81896e18617090f2ddb39f0ed51a0f5a5f461d440",
-    "title": "the lost delaycated (flowerbed)",
-    "artist": "哀愁マニア obj: qtp13",
-    "url": "https://onedrive.live.com/?cid=EDC72D529484CBCB&id=EDC72D529484CBCB%21212",
-    "url_diff": "https://stellabms.xyz/upload/3778",
-    "level": "sl3,///3"
-  },
-  {
     "md5": "4566892d4fed326c39e6e7672ba5cd49",
     "sha256": "294975d85e6aa17e30a736a60fbdb154bcad20f7af7ee784df042f399114e52e",
     "title": "宮子 [Maniac7]",
@@ -208,6 +199,15 @@
     "url": "http://qstol.info/events/venue/detail?event=3&id=42",
     "url_diff": "https://www.dropbox.com/s/194hgwhso3g0ok6/422_q_mild.bms?dl=0",
     "level": "sl3,///3"
+  },
+  {
+    "md5": "28950057e9b94ed4c72f0f6ff1b262a8",
+    "sha256": "bc743f17af1fb55ef8de26d81896e18617090f2ddb39f0ed51a0f5a5f461d440",
+    "title": "the lost delaycated (flowerbed)",
+    "artist": "哀愁マニア obj: qtp13",
+    "url": "https://onedrive.live.com/?cid=EDC72D529484CBCB&id=EDC72D529484CBCB%21212",
+    "url_diff": "https://stellabms.xyz/upload/3778",
+    "level": "sl4,///3"
   },
   {
     "md5": "a5ff700022943d49f34614cc181087f2",
@@ -288,15 +288,6 @@
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=205&event=88",
     "url_diff": "http://gnqg.rosx.net/upload/",
     "level": "sl4,///4"
-  },
-  {
-    "md5": "282117118fdaa21e5108edef77028b96",
-    "sha256": "eebe4bfc0619c0b96f01e728031b18af3cc3e62d29bb31739d5ea7b65702cff6",
-    "title": "MANHATTAN  [Debut]",
-    "artist": "ゆんゆん obj: qtp13",
-    "url": "https://drive.google.com/file/d/1rWBL1AB0rlZckgkLWhvV3a7tqj5BU7j5/view?usp=drive_link",
-    "url_diff": "https://stellabms.xyz/upload/7110",
-    "level": "sl5,///4"
   },
   {
     "md5": "d33950e1add0bf47a18e1c13e419ca9d",
@@ -394,23 +385,6 @@
     "url": "http://colosseo.nekokan.dyndns.info/c02_shuffle/detail.php?n=11",
     "url_diff": "http://hakkanbms.web.fc2.com/sabun/shirikezuri.zip",
     "level": "sl5,///5"
-  },
-  {
-    "md5": "e5d67212b0a5c62476a77be325fb9650",
-    "sha256": "c46f2618087a7148698be71e15c6194511d7d16f8086be0baa33801938f0b17a",
-    "title": "暴走 ~ out of control",
-    "artist": "Tatsh (Movie: MUSH.T / BMS: Zris)",
-    "url": "https://venue.bmssearch.net/letsbmsedit4/26",
-    "level": "sl5,///5"
-  },
-  {
-    "md5": "c938131396790408444c5168a3e1a796",
-    "sha256": "d1ff4cb4c2d1dd613027d20d548a072427ef054dcf22d4642369f8e1f7e1ba59",
-    "title": "Andro [id]",
-    "artist": "紅蓮月影 BGA:A-ZERO Project / obj:LAPIS",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=238&event=104",
-    "url_diff": "https://web.archive.org/web/20230610112849/http://lapisbms.xyz/",
-    "level": "sl6,///6"
   },
   {
     "md5": "a309711f9a41169b22d21c6590443c06",
@@ -517,15 +491,6 @@
     "artist": "U.P. obj : Mary_Sue",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=145&event=65",
     "url_diff": "https://marysue.darksabun.club/",
-    "level": "sl7,///7"
-  },
-  {
-    "md5": "d88c283a978974ebfa7a1da7bd151949",
-    "sha256": "52bd2d29e80c693ee5b0e903b7c863d3693310301f6da2542c1bf2c380241021",
-    "title": "nightmare -Luna-",
-    "artist": "U-hey Seta feat.madoka* / selene.",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=56&event=141",
-    "url_diff": "https://stellabms.xyz/upload/2927",
     "level": "sl7,///7"
   },
   {
@@ -705,15 +670,6 @@
     "level": "sl9,///9"
   },
   {
-    "md5": "836662d32209c2ac0f0ce119e8de96fe",
-    "sha256": "22408ecad83a3dda54e70ad36d61108cb67b7a602db6e161afee8d871791684a",
-    "title": "EVERLASTING HAPPiNESS↑ [INSANE]",
-    "artist": "psi obj:Azure",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=109",
-    "url_diff": "同梱譜面",
-    "level": "sl9,dl-2"
-  },
-  {
     "md5": "363519b2bec6e757cfd0e290ec1f8b9c",
     "sha256": "e67400a26b87baae15091a8ca42f52e877f33e68c50a0d47799aae4b0090b4b4",
     "title": "YOUR REALITY FLIP [INTENSE 7K]",
@@ -741,15 +697,6 @@
     "level": "sl10,///10"
   },
   {
-    "md5": "d29b68d855ab7a34034ef3fdad24f08c",
-    "sha256": "dce775ef045a15485e24bae8b811d9f0423c18344a721ab7bc5330ddba916cbc",
-    "title": "妹 [ONICHA]",
-    "artist": "TRIAL BGA：出前　obj：torisan",
-    "url": "https://venue.bmssearch.net/bmskanji2/8",
-    "url_diff": "https://stellabms.xyz/upload/8513",
-    "level": "sl10,///10"
-  },
-  {
     "md5": "0767b28a8b20a792a185761bee33940d",
     "sha256": "d13c669e1b60f7921e636c7e176442a32279c20e8f8370e2079aef4476f1975e",
     "title": "Boxel Adventure [7-1]",
@@ -765,6 +712,15 @@
     "artist": "潤羽LeaFあ obj.うに",
     "url": "https://drive.usercontent.google.com/download?id=1OBDEf4HylKWztTz-G032Ojz6WGbzDPk2&export=download",
     "url_diff": "https://stellabms.xyz/upload/4852",
+    "level": "sl10,dl-2"
+  },
+  {
+    "md5": "836662d32209c2ac0f0ce119e8de96fe",
+    "sha256": "22408ecad83a3dda54e70ad36d61108cb67b7a602db6e161afee8d871791684a",
+    "title": "EVERLASTING HAPPiNESS↑ [INSANE]",
+    "artist": "psi obj:Azure",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=109",
+    "url_diff": "同梱譜面",
     "level": "sl10,dl-2"
   },
   {
@@ -839,15 +795,6 @@
     "level": "sl11,dl-1,///11"
   },
   {
-    "md5": "c32f4dc87a0380e3b0a7fde14807d454",
-    "sha256": "270193b727fa26f4a8936a60e141d12bba6ec0a43f059aa8d0523427c365caf6",
-    "title": "Endeavor [DELAY-E]",
-    "artist": "ZUN(Arr.sun3) obj:ina",
-    "url": "https://mega.nz/folder/FNFDCQaT#wfv-iI4UuSIaGpP0oFZdtQ/file/4QE2wDzK",
-    "url_diff": "https://stellabms.xyz/upload/1125",
-    "level": "sl11,dl-1,///8"
-  },
-  {
     "md5": "96af0b0fd5f9e61ed5078494776a951e",
     "sha256": "93b9c27cc7a73b2da2840f27d187b1352f0c93a0624acaa9b1bfeaf8615f0559",
     "title": "Blooderay Malie [D-Heavy]",
@@ -891,15 +838,6 @@
     "url": "https://www.mediafire.com/file/qbe53ak231k6ipu/%255BCOMPOSER_1%25EF%25BC%258FVISUALIZER_1%255D_Red.zip/file",
     "url_diff": "https://stellabms.xyz/upload/7653",
     "level": "sl11,dl-2,///11"
-  },
-  {
-    "md5": "04588b6061302d121eee2491a7c8ecd2",
-    "sha256": "4b4c5aee92b0f449b274872643a7cf8b1edaf217ac825f340aa74346d4666500",
-    "title": "LOW [DRIZZLE]",
-    "artist": "エクスペリメンタル三郎 obj:Keysa",
-    "url": "https://venue.bmssearch.net/bmstukuru2024/58",
-    "url_diff": "https://stellabms.xyz/upload/7928",
-    "level": "sl12,///11"
   },
   {
     "md5": "82355b409aa3f84486d15844e8abbd52",
@@ -970,15 +908,6 @@
     "title": "spectrupture [INSANE]",
     "artist": "RNY",
     "url": "https://venue.bmssearch.net/bmstukuru2026/43",
-    "url_diff": "同梱譜面",
-    "level": "sl12,dl-1"
-  },
-  {
-    "md5": "b93fcf928a9a4c5a47ab6a106b61fd89",
-    "sha256": "77cdf7580aca1bda0e47ff8a6aec003a8a9c41feb9de4d59bee9ddd13861a044",
-    "title": "work.it ＾＾overtime",
-    "artist": "dandeless obj:多要素糞譜面暴食症候群",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=95&event=133",
     "url_diff": "同梱譜面",
     "level": "sl12,dl-1"
   },
@@ -1106,14 +1035,6 @@
     "artist": "牧野 obj.Guanacoite",
     "url": "https://dropbox.bms.ms/u/64302289/makino_anolog_yokochou.rar",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/04053.zip",
-    "level": "sl12,dl-1,///12"
-  },
-  {
-    "md5": "2f67a713658be4350e0e1a11f2c646b5",
-    "sha256": "a943357077a67fbe911b4e0ada1d9ed3e668a17ceaa2e27a461d2e647655b631",
-    "title": "豹変シーン、ピース写真でいけますか！？ [いけません]",
-    "artist": "momo★yama (VOCAL:Mai・Ryo)",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=7&event=149",
     "level": "sl12,dl-1,///12"
   },
   {
@@ -1546,6 +1467,14 @@
     "url": "https://kbwnk.net/bms_oto09.htm",
     "url_diff": "https://venue.bmssearch.net/ssss_free/10",
     "level": "st1,dl1"
+  },
+  {
+    "md5": "598ad0b7c6904962da8091bcd6999d1f",
+    "sha256": "a4641d3922b860533003119f8139380dcc0e6cab13136dcdb0d35ed23c32f1d2",
+    "title": "スーパーマーケット モルフ　テーマソング [HEARTFUL]",
+    "artist": "店長:大前 司 | 鮮魚担当:はらもりよしな | 青果担当:ayame | 精肉担当:LLRK | 惣菜担当:魔女",
+    "url": "https://mega-mor-fest.netlify.app/",
+    "level": "st1,dl2"
   },
   {
     "md5": "b2d52a47e53ec53b5a4147015dd1351c",

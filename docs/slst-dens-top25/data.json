@@ -82,19 +82,19 @@
     "level": "sl0"
   },
   {
-    "md5": "e6e5eb41c233a01812c5f54508a298ca",
-    "sha256": "c84ece04dd0f63ea05f1df9ac837bfb975d68a58117c916d1bb6a8ec734bd71d",
-    "title": "Day Life (Happy-Chowayo Remix!!) [激辛]",
-    "artist": "Warak Remixed by JURUMA",
-    "url": "https://drive.google.com/file/d/1X1wXo-ldNEEawnY9C0OsVjrQZOVBmAmc/view?usp=sharing",
-    "level": "sl0"
-  },
-  {
     "md5": "e8618b082d72096e9793c4fe8d8dfed0",
     "sha256": "d759746b01bc4cdfb4fe9541b6604fd35dfeb2d4b5e484a105134d35f36bcc99",
     "title": "ETERNAL DRAIN (ANOTHER)",
     "artist": "カラフル・サウンズ・ポート",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=276&event=74",
+    "level": "sl0"
+  },
+  {
+    "md5": "b7c4b2b39c5cc94883148c9020ef8a84",
+    "sha256": "03865775db93c8e4f2fc9b867576df98597513bf65c9880b9c6ad881ffdf705f",
+    "title": "EUROBEATアイドル橘花音のテーマ",
+    "artist": "nmk feat.EUROBEATアイドル橘花音",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=87&event=110",
     "level": "sl0"
   },
   {
@@ -254,6 +254,15 @@
     "level": "sl0"
   },
   {
+    "md5": "069ff9cd7b2780ee82a7a76005afbc4d",
+    "sha256": "fe6eb6719429e496d0117b862ec03587277e86c1ce1abfe31c336afc86242f40",
+    "title": "Still Alive In Love [strawberry]",
+    "artist": "FALL feat. yufu_sekka obj.にゃむ",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=20&event=61",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01842.zip",
+    "level": "sl0"
+  },
+  {
     "md5": "d46e8490a06f725bf67e33af6835c347",
     "sha256": "903df6911cc65545b64669016aff0f7e63e9a9f05ab318df50d8b58a32847cb5",
     "title": "Sunny [Charmante]",
@@ -300,14 +309,6 @@
     "title": "apres-midi",
     "artist": "Mr.Faine",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=233&event=142",
-    "level": "sl0"
-  },
-  {
-    "md5": "7f1e9efd45eaeea99928f4de86358418",
-    "sha256": "fdbd170798ebcfc46b25cd9e100bf9dfb11e18234344794b17c489663e7ba559",
-    "title": "epilogue [terrfiction]",
-    "artist": "VeetaCrush bga: あるし obj: Scely",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=32&event=137",
     "level": "sl0"
   },
   {
@@ -434,14 +435,6 @@
     "level": "sl0"
   },
   {
-    "md5": "8a390ce7f413018a794f58dcaac422ff",
-    "sha256": "f11249a25f81e9b54eb763a8605f3c0a64019d8269c8b6d56fa75205b0a8f5c2",
-    "title": "ラスティゲート [ANOTHER]",
-    "artist": "あとぅす feat.はらもりよしな BGI:りーふぱいザウルス",
-    "url": "https://venue.bmssearch.net/bmstukuru2025/65",
-    "level": "sl0"
-  },
-  {
     "md5": "c03142a484c33634cad33a38f5fbea9b",
     "sha256": "01cf9f1be77b9714f779e6fa802a9c9f69cda101c0593b73b2e174a55e57bf5d",
     "title": "堕楽の園 [HYPER]",
@@ -533,22 +526,6 @@
     "level": "sl1"
   },
   {
-    "md5": "d18b8b85af51959f7f93ddcaf03bb253",
-    "sha256": "47b88c62283c29763925db44f4a067609d6dad315115a36910c19fe077288465",
-    "title": "After School Dessert(Uzawa&Kazusa HardCore Remix) [SP Miracle 5000]",
-    "artist": "KARUT(Remixed by nekomimi_STRaw)  / BGA: MUSH.T",
-    "url": "https://venue.bmssearch.net/kivotos/3",
-    "level": "sl1"
-  },
-  {
-    "md5": "f14357d72c2c11081fd45dc00aa4cffa",
-    "sha256": "b79af9b79e4348b2063c2b5cbde2cd965fa54d3d5d7a4492ce386180d85db7f8",
-    "title": "AirTrip-SF#2-[ANOTHER]",
-    "artist": "TiS",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=154&event=96",
-    "level": "sl1"
-  },
-  {
     "md5": "37f5309c50a7cbc2d43243ace22c91ac",
     "sha256": "904746165e22c9a6e295f63062ebb80605d2d57ddf01b30e1cd5e2d684fb2a43",
     "title": "Alitatrieb [Madness]",
@@ -635,15 +612,6 @@
     "level": "sl1"
   },
   {
-    "md5": "0e238760056f24d507a3564421a431c9",
-    "sha256": "dd397d2499df524be9df5e9018ca572f260ac13c4854dde4eda62100261db65a",
-    "title": "HAPPY☆LUCKY☆BABY -UNHAPPY-",
-    "artist": "DJ TAKUAN 及び 白羽美依 / Note:薄杏",
-    "url": "https://drive.google.com/file/d/1xcW1TQYdTWCTIwIU7JllL-ozlb7KkaPy/view?usp=drive_link",
-    "url_diff": "https://darksabun.club/mirror/absolute/uploader/up1926.rar",
-    "level": "sl1"
-  },
-  {
     "md5": "cd2fbc9f031f3c8af21a73f0acbd8f0a",
     "sha256": "928fb5dc32bfdf952eb45e6674c48578b0368310ae6432f6f8ae235b1e6acdbf",
     "title": "HARDHOME feat.Megpoid [INSANE]",
@@ -718,14 +686,6 @@
     "artist": "Ryo Nakamura/obj_jakko Movie : Photonskyto",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=79&event=88",
     "url_diff": "https://www.dropbox.com/s/wrrql6oz64marqf/late_summer_a%2B.bms?dl=0",
-    "level": "sl1"
-  },
-  {
-    "md5": "18ed54e6f91c4e7315f6c03885d892a2",
-    "sha256": "8bd7dc2f56b91a9e4e10712c66b9aed006c29629b57c4637322c76cad0b9eed7",
-    "title": "Let's Go With...(TearDrop Remix)feat.Mai/重音テト [ANOTHER]",
-    "artist": "やまだぶりん a.k.a ゲヘナアカモップ BGI:たんっっ",
-    "url": "https://venue.bmssearch.net/morekivotos/8",
     "level": "sl1"
   },
   {
@@ -866,20 +826,19 @@
     "level": "sl1"
   },
   {
+    "md5": "b9c7bc62daea8f9ccd4502328d624486",
+    "sha256": "dfdb88f1035e27630598f31fc14f534efc619a19bb2f78a103128509c482cf6a",
+    "title": "Strawberry Mint Chocolate [ice cream]",
+    "artist": "Yu^ta feat. みずにんじん",
+    "url": "http://yuinore.net/2017/02/smc-package/",
+    "level": "sl1"
+  },
+  {
     "md5": "022ed61d7efcf1f0fcd2931b81703b4a",
     "sha256": "f5aab3ce442a9ba54eb2ae5cb6f9d267686afac813b799a3b606265e71ffadba",
     "title": "Suffering of screw [BlackAnother]",
     "artist": "Sakamiya feat.遊左 未 img:moyura",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=105&event=110",
-    "level": "sl1"
-  },
-  {
-    "md5": "d9f16cec329ca6b573937fd82b7773fa",
-    "sha256": "e058b298231d4f17de9bb159700f79726614f15561d1cac98f65eb98b44882c5",
-    "title": "VERITAS [Crystal]",
-    "artist": "69 de 74 BGA:Kengo Nakao / OBJ:hecando",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=248&event=149",
-    "url_diff": "https://stellabms.xyz/upload/7036",
     "level": "sl1"
   },
   {
@@ -1043,6 +1002,14 @@
     "level": "sl1"
   },
   {
+    "md5": "ce73f117ef9c4a3ff40fb8069e1c3dda",
+    "sha256": "a399dc8e429694da0ae9caa17aa74e87eedbfc5fafd14a830f30e6b7897b7dde",
+    "title": "絵空事の世界と私 [Another]",
+    "artist": "イヴ",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=381&event=83",
+    "level": "sl1"
+  },
+  {
     "md5": "357d04fd549a574a147f8fa44b11e614",
     "sha256": "fade61b9553f76e98c1af771049d6b55e8d9f8cbdd9f8d0b1eafb759ac29d7d4",
     "title": "舞姫 ～buki～　[★Beginner]",
@@ -1067,15 +1034,6 @@
     "url": "http://media.outphase.com/bms_database/sen-goku/tori_eurotechno.rar",
     "url_diff": "http://absolute.pv.land.to/uploader/upload.html",
     "level": "sl1"
-  },
-  {
-    "md5": "843e88268a449b08a1e76a5320ef9a4f",
-    "sha256": "419633189fcaca8579dc6ac0e82ecfcac40683b8430ef8ec36d32572e141db7b",
-    "title": "A c i - L - - t w i  l i g h t -",
-    "artist": "裏 吉 川 / selene.",
-    "url": "http://malie.noor.jp/",
-    "url_diff": "https://stellabms.xyz/upload/5755",
-    "level": "sl2"
   },
   {
     "md5": "289e3298016255adb4a065fdccc1f1c1",
@@ -1124,15 +1082,6 @@
     "title": "Blooming Jump! [SP あなざー]",
     "artist": "卯月",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=5&event=109",
-    "level": "sl2"
-  },
-  {
-    "md5": "a5bcfb406710e0e78492cca7690169df",
-    "sha256": "80e2c0954f486081ca71a0dba312ba0723dd144be3addea328d42c33fe10dc3b",
-    "title": "CHASER [DRIZZLE]",
-    "artist": "SHIKI obj:Keysa",
-    "url": "https://web.archive.org/web/20210929150352/http://shiki2.sakura.ne.jp/shiki_chasermq.rar",
-    "url_diff": "https://stellabms.xyz/upload/7295",
     "level": "sl2"
   },
   {
@@ -1242,15 +1191,6 @@
     "title": "HYPER BURST ΘVERDRIVE [SP ANOTHER]",
     "artist": "tkqn14_Append Respect for Y.Y. obj // tkqn14",
     "url": "https://sukestonepyua.wixsite.com/bmspackprimitiv",
-    "level": "sl2"
-  },
-  {
-    "md5": "73add22609ad1bc2f7a8437c591bade5",
-    "sha256": "2c782fb7348d8aee8c2858855f9f740ded64ae071b66eebb927990234b68590a",
-    "title": "Harder Experience [Heaven]",
-    "artist": "MONO obj/Captain",
-    "url": "https://drive.google.com/file/d/11thlxch18DSXoj9h0tsSAmxNBFyQ3DK4/view?usp=drive_link",
-    "url_diff": "http://captainbms.web.fc2.com/sabun/_hex_heaven.zip",
     "level": "sl2"
   },
   {
@@ -1405,6 +1345,15 @@
     "artist": "xi obj:七海",
     "url": "https://bms.wrigglebug.xyz/download/Time%20files.7z",
     "url_diff": "https://stellabms.xyz/upload/5276",
+    "level": "sl2"
+  },
+  {
+    "md5": "f8222717e5b28238c41458d591e284ae",
+    "sha256": "8d65fb80d98027e9a74531617e4b74a50e0c538787f9f66645f9b3acf254082c",
+    "title": "Under the starry sky [ZOI]",
+    "artist": "sukuramu42 BGI:恋々 / obj:SUZUKAZEΛ",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=502&event=110",
+    "url_diff": "http://suzukazekuhare.web.fc2.com/suzukazelist.html",
     "level": "sl2"
   },
   {
@@ -1565,6 +1514,14 @@
     "level": "sl2"
   },
   {
+    "md5": "89db3567b8604113d4f144211ffe0727",
+    "sha256": "2231b1dc99783589b92115784b212b71a548c473d48aafc28fb644cf606368f9",
+    "title": "四葩 ～よひら～ [満開]",
+    "artist": "うまるつふり",
+    "url": "https://venue.bmssearch.net/hanadayori/14",
+    "level": "sl2"
+  },
+  {
     "md5": "df74fc6538c854e7366dbd51686ec056",
     "sha256": "39126b82c70efb4ee99d11bfcbe811ca847e5f0cda10027a9459d9895b157147",
     "title": "天衣無縫 (てんこ)",
@@ -1694,14 +1651,6 @@
     "level": "sl3"
   },
   {
-    "md5": "188a867f28b8ec3a920280bea5409de6",
-    "sha256": "de61d88c7a1a3a82ea4c30a6ada946ec4e8abd0a0b80812f62f7accc5fb554b3",
-    "title": "Distant World [SP INSANE]",
-    "artist": "ohon",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=139",
-    "level": "sl3"
-  },
-  {
     "md5": "5a7f422b05a7867ccdd47f10ebe31907",
     "sha256": "75eb8ee47975d97db7de7ba7977c6caa855fc168bbcecb95fb7909d7377dced4",
     "title": "ENERGY SYNERGY MATRIX",
@@ -1724,6 +1673,14 @@
     "artist": "nmk feat.橘花音 / obj:十六夜 BGA:わっふゑ",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=181&event=123",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/02372.zip",
+    "level": "sl3"
+  },
+  {
+    "md5": "8df4f4401c4876dc7050df6fd12c6a88",
+    "sha256": "5d76d5709ad239c1dc48132dda8c183b437766074f1d8ca10b801ed754a5963c",
+    "title": "Fantasmagoria [MANIAC]",
+    "artist": "MONO",
+    "url": "https://drive.google.com/file/d/1KuJzwoGjI6d-sSjSwP-LXRpOlQfeS7ie/view?usp=sharing",
     "level": "sl3"
   },
   {
@@ -1777,15 +1734,6 @@
     "level": "sl3"
   },
   {
-    "md5": "91f9dc675a8f646808b2834441ca423f",
-    "sha256": "d2a88a6cc0fe6196857012cd3b85ddcc1b537719fa51747269991664932fc55d",
-    "title": "Magical Love Words(Maniac)",
-    "artist": "源屋feat.ユスラ / air",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=86&event=36",
-    "url_diff": "https://www.dropbox.com/s/q74y3o7l1lwskd0/minamotoya_air_maniac.bms?dl=0",
-    "level": "sl3"
-  },
-  {
     "md5": "666945fc86b26493aa6908bd6e74cb06",
     "sha256": "1181dd70ab2fa3c13d705729f5dca9a3159201d7001ee00ae9add082d0b50282",
     "title": "Mermaid [7key Extra]",
@@ -1822,29 +1770,11 @@
     "level": "sl3"
   },
   {
-    "md5": "6300dfafb5c57ba753a9133f37ad890c",
-    "sha256": "c5078dd9d14ecf75e3063603636a589e1e09ca306e26f74053110583d6c655c3",
-    "title": "Precious!!![7key,Bonus]",
-    "artist": "mommy",
-    "url": "https://dump.shinonome.ca/BMS/Precious%21%21%21.7z",
-    "url_diff": "同梱譜面",
-    "level": "sl3"
-  },
-  {
     "md5": "4d1134c252eb5dfdf5dfa2424b035a89",
     "sha256": "73210ae1166d9ea73bb8f4eb39ff373e598c138e198aa89b97a2f2543d0fb06f",
     "title": "Shamshir -rough Pt.2- [7key,Another]",
     "artist": "mommy",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=323&event=127",
-    "level": "sl3"
-  },
-  {
-    "md5": "66bf8efbe5f6e4760d48538167079c8f",
-    "sha256": "83bb95aa8f28c4f6dfd2f2f4d36b117b508024cf7ed62a1dd9a554a2711346e0",
-    "title": "Stray Toy's Adventure!![HARD]",
-    "artist": "梅干茶漬け/obj:赤い人",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=341&event=123",
-    "url_diff": "https://darksabun.club/mirror/akred/bmsfile/_StrayToysAdventure-HARD.bms",
     "level": "sl3"
   },
   {
@@ -1871,15 +1801,6 @@
     "artist": "void 鴫野エイカー",
     "url": "https://bmssearch.net/venue/detail?event=vfpq02&no=25",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01370.zip",
-    "level": "sl3"
-  },
-  {
-    "md5": "1eabef57130f6e66f6b46e3fb0f6e9d9",
-    "sha256": "a5c595de6908b9c2f4e45068070a1bd80c105d79a3c2e9632d3ffa45da4bfa92",
-    "title": "YAKEKUSO BOYS [ヤケメシ]",
-    "artist": "長沼浩太（バナナ太郎） obj.Mallow♪",
-    "url": "https://dropbox.bms.ms/u/63612044/YAKEKUSO_BOYS.rar",
-    "url_diff": "https://drive.google.com/file/d/1PRtvsdVVVzuKujL1Y4zehNofQZxCdjir/view?usp=sharing",
     "level": "sl3"
   },
   {
@@ -2003,14 +1924,6 @@
     "title": "冬霞 [ANOTHER]",
     "artist": "優木沙雪 feat.可不",
     "url": "https://venue.bmssearch.net/bmstukuru2025/95",
-    "level": "sl3"
-  },
-  {
-    "md5": "89db3567b8604113d4f144211ffe0727",
-    "sha256": "2231b1dc99783589b92115784b212b71a548c473d48aafc28fb644cf606368f9",
-    "title": "四葩 ～よひら～ [満開]",
-    "artist": "うまるつふり",
-    "url": "https://venue.bmssearch.net/hanadayori/14",
     "level": "sl3"
   },
   {
@@ -2174,15 +2087,6 @@
     "title": "Cutee☆NeverLand [EXTRA]",
     "artist": "sak with.ごくごくプリン Movie: げ～むばか",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=22&event=127",
-    "level": "sl4"
-  },
-  {
-    "md5": "0ead2b274c39d361569bc677ea285ee9",
-    "sha256": "4c88bcbdab11b59cdf6e8dde0a38b8c58f820c9341033396abd5a24a89209e95",
-    "title": "Demystify Feast [ZOI]",
-    "artist": "zun /arr_sept / image & obj:SUZUKAZEΛ",
-    "url": "https://web.archive.org/web/20130616202118/http://www.scn-net.ne.jp/~estine/bms.html",
-    "url_diff": "https://stellabms.xyz/upload/7293",
     "level": "sl4"
   },
   {
@@ -2476,14 +2380,6 @@
     "level": "sl4"
   },
   {
-    "md5": "bf4319df1c7a8d2b1138bdf26d5bb350",
-    "sha256": "e6dafa2b1ac78dd80e438aaffa0d81632bb2a8bed62bab890a64269532ffb228",
-    "title": "永劫綺譚の純潔葬花",
-    "artist": "nmk feat.橘花音 Guitar:はらたま BGA:わっふゑ",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=202&event=116",
-    "level": "sl4"
-  },
-  {
     "md5": "e44166113b52b63f9330d435761ce52f",
     "sha256": "64737f4510e109bff1804bf9b245bb5d80087754b53a3ac3a78c68844e9a8c6e",
     "title": "温泉大作戦 [ZOI]",
@@ -2533,6 +2429,15 @@
     "artist": "MiKaDo",
     "url": "https://k-bms.com/party_pabat/party.jsp?board_num=24&num=3&order=reg&odtype=a",
     "level": "sl4"
+  },
+  {
+    "md5": "1e4cf6ab1e453a9cc009753b3b69e341",
+    "sha256": "5d9b8b26326dbc0ccd98d0d2801c724ccab13ae209ee6c6f29d3d32dde2196f2",
+    "title": "Alice in Misanthrope -厭世アリス- [rejection]",
+    "artist": "LeaF Movie:想起 / Illust:セシル◇タイト / obj:eclair et fleur",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=501&event=110",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00073.zip",
+    "level": "sl5"
   },
   {
     "md5": "bebcb4ccdaa9b43840d91a7ccd13e355",
@@ -2585,15 +2490,6 @@
     "artist": "nmk feat.橘花音 obj.あかり",
     "url": "https://docs.google.com/uc?authuser=0&id=0B97xj9Ow1Tu8SVFqZFptdjlZdkk&export=download",
     "url_diff": "https://stellabms.xyz/upload/3957",
-    "level": "sl5"
-  },
-  {
-    "md5": "d72477a3cbf5f2c096039a4685b4929f",
-    "sha256": "256e41ca27680baaba9b01f31d17c57789a8a9a8c5aa77206efce9d2ee11552e",
-    "title": "EVERLASTING HAPPiNESS↑ [ZOI]",
-    "artist": "psi obj:SUZUKAZEΛ",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=109",
-    "url_diff": "http://suzukazekuhare.web.fc2.com/suzukazelist.html",
     "level": "sl5"
   },
   {
@@ -2790,14 +2686,6 @@
     "level": "sl5"
   },
   {
-    "md5": "fec2e9972e2b50d9bb6f36419eb84389",
-    "sha256": "611a647efe98ea0143a635ed883c485fee8671ea91cfc902a1c452d7d6277a18",
-    "title": "ナイト・オブ・ナイツ -鬼畜ピアノ-",
-    "artist": "Izayoi",
-    "url": "http://www1.axfc.net/uploader/He/so/282251",
-    "level": "sl5"
-  },
-  {
     "md5": "f2c5cac6fdb8a023cd82823f54e7858c",
     "sha256": "d6cdf1b67d53514c9fd4e037181c3d0cc4003eb488784cc23416bcf742dd7e10",
     "title": "ニライカナイ (short ver.) [Dystopia]",
@@ -2953,14 +2841,6 @@
     "level": "sl6"
   },
   {
-    "md5": "84787abf5657061b312d002d1bdc72e7",
-    "sha256": "3f21af0644b4156f012cb1d895f2bee4de4b81a866a41d7f2188e7450bd7bcb7",
-    "title": "GOODDRILL [削]",
-    "artist": "EBIMAYO obj:Lian",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=274&event=137",
-    "level": "sl6"
-  },
-  {
     "md5": "081f3e162b1d88f0f0e59a44593af6e4",
     "sha256": "629393926a83860f36bc9b65258d22d3d93cac7112207dc975f014a400ce223a",
     "title": "HEXPERUS [SP INSANE]",
@@ -3001,15 +2881,6 @@
     "artist": "mommy",
     "url": "http://mommy16807.seesaa.net/article/126080769.html",
     "url_diff": "https://web.archive.org/web/20190917071620/http://sabosabun.tank.jp/",
-    "level": "sl6"
-  },
-  {
-    "md5": "5417b649bdb6524d2af899fa8c591747",
-    "sha256": "56996e1aab9676b9b7c9865c777db28ba440b9c1fd2c765b2a392726d1a5a7ab",
-    "title": "Last! Least! Regrets!! [ZOI]",
-    "artist": "beatMARIO / tomsfir / obj:SUZUKAZEΛ",
-    "url": "http://cool-create.cc/bms/btm_llr.html",
-    "url_diff": "https://dl.dropboxusercontent.com/s/udi05qdd6939ae7/btm_llr_zoi.zip",
     "level": "sl6"
   },
   {
@@ -3329,15 +3200,6 @@
     "level": "sl7"
   },
   {
-    "md5": "6fa9f4f592d539f45f83c6ac22665580",
-    "sha256": "c082d9dd8f782cd1ceb3b914cdbf2499ba035da52dd3d3c33e49e79d3e0f6c68",
-    "title": "Jemdet -Luna-",
-    "artist": "SOMON / selene.",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=280&event=140",
-    "url_diff": "https://stellabms.xyz/upload/2621",
-    "level": "sl7"
-  },
-  {
     "md5": "39ad67fbdc031d92ea62e8bc0efdf2ca",
     "sha256": "4fff39d3631bcaa6f2bffbf567f87ece515127dfe8125ff766b1c7ca3070e4eb",
     "title": "Kirby in Luminous Land [ZOI]",
@@ -3550,15 +3412,6 @@
     "level": "sl7"
   },
   {
-    "md5": "73cf122e78dec318136399c71936cc58",
-    "sha256": "3559f5aee4675aeaf162d3a46c05bbf6a05411ccface37b78a4d7dbdd119aa92",
-    "title": "翼の折れた天使たちのレクイエム[HARDEST]",
-    "artist": "Sakamiya feat.前野 mov:hx/obj:赤い人",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=123",
-    "url_diff": "https://darksabun.club/mirror/akred/bmsfile/requiem_HARDEST.bms",
-    "level": "sl7"
-  },
-  {
     "md5": "9ffd7ddd5a9d16077eeee206e3dc7ab3",
     "sha256": "dc6d57b1205feaa47758e9a81630b5076b85d5e99ff9297e0f57d164edb98587",
     "title": "Amusing Reflection Rag. [F]",
@@ -3600,23 +3453,6 @@
     "artist": "litmus* feat. Conyabata obj:3830",
     "url": "http://drive.google.com/file/d/1qdRJl8r4WVQjrC9klcNpE6xR3mkHeNkJ/view?usp=sharing",
     "url_diff": "https://stellabms.xyz/upload/2215",
-    "level": "sl8"
-  },
-  {
-    "md5": "b94931469f09b230256eadad8bd752c8",
-    "sha256": "3c7508bcb537f11936518355e2d1eb0852290e55a116b844cfa5cb41d595c4ff",
-    "title": "EXCEED THE D [INSANE]",
-    "artist": "69 de 74 BGI:DRIVE.",
-    "url": "https://www.dropbox.com/s/mn9ani1yyhf22tq/%5B69%20de%2074%5DEXCEED%20THE%20D.zip?dl=1",
-    "level": "sl8"
-  },
-  {
-    "md5": "c60cf15d9aa7a6ba5f668ec93af51919",
-    "sha256": "11e0b9c78021e53e91f919271a163302f059885abb9c4c92d3bbc79533fa4b26",
-    "title": "EXILE[HARDEST]",
-    "artist": "-45 /差分　赤い人",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=184&event=65",
-    "url_diff": "https://darksabun.club/mirror/akred/bmsfile/Exile-HARDEST.bms",
     "level": "sl8"
   },
   {
@@ -3776,15 +3612,6 @@
     "level": "sl8"
   },
   {
-    "md5": "18b342075ee91d442c442f61e299d744",
-    "sha256": "9b8ba8ab097fddf9ac072dffa3ced6d1104396fb66b8dc9aa7c9e422ca0af860",
-    "title": "Weaponhuman [フィジカル横人間-1]",
-    "artist": "paraneumann obj:PhysicalThinhuman/arr:魔女",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=20&event=131",
-    "url_diff": "https://stellabms.xyz/upload/7823",
-    "level": "sl8"
-  },
-  {
     "md5": "8ff8f7dca521b31d3097066e97874540",
     "sha256": "3e4eba81f1877f56365821f26ae140c48a7da016fc06ab2c13300577503f86f5",
     "title": "cotton39% (EX)",
@@ -3837,12 +3664,12 @@
     "level": "sl8"
   },
   {
-    "md5": "ba156bdb9f1281dfffdd99a76e12c738",
-    "sha256": "ac82959c4173e7fb9d741ec27d51aac85377485f0c6625c9c0db8efe7899bb74",
-    "title": "冥府蒸気質香味関数卵祭 [春宵一刻値千金]",
-    "artist": "6CHA9N mov: ミツメサチ obj:でっていう99",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=36&event=146",
-    "url_diff": "https://stellabms.xyz/upload/7534",
+    "md5": "ef2d11fd7642c5f183097809e1595b9c",
+    "sha256": "d2cc2ab6ba23aad5fbcdd2fedf0036c86f570e1a13e6fc12d07d895e1569f30a",
+    "title": "レシュノルティア [Atharther]",
+    "artist": "あとぅす feat.はらもりよしな BGI:りーふぱいザウルス  obj.Atharnal",
+    "url": "https://venue.bmssearch.net/hanadayori/21",
+    "url_diff": "https://atharnal.github.io/diff/table.html",
     "level": "sl8"
   },
   {
@@ -3894,6 +3721,14 @@
     "sha256": "da6df0bc4c7783d8033d1cccdab7a3e847aca0b86acf6bf6a5a65c4c45ce1d7b",
     "title": "諦胆/Teitan (kyou1110 & Takuya Namba remix) [EX]",
     "artist": "Takuya Namba / Remixed by kyou1110 & Takuya Namba illust:morph / obj:LED",
+    "url": "https://mega-mor-fest.netlify.app/",
+    "level": "sl8"
+  },
+  {
+    "md5": "9567b3911ae10de35fe6a5885824b0ff",
+    "sha256": "dcd4d9a5369e1d495d9ac974af1146eab368f7ed6bcbc890a1514e520d35ce1d",
+    "title": "遺されたイルルヤンカシュの寂寥 [SP INSANE]",
+    "artist": "鈎兎(KagiUsagi)",
     "url": "https://mega-mor-fest.netlify.app/",
     "level": "sl8"
   },
@@ -3987,6 +3822,15 @@
     "level": "sl9"
   },
   {
+    "md5": "0e44e4ac3b9955124859563def40c3a4",
+    "sha256": "f2b7aa8dd5cb8a119bf3f829a10365004bc2a4da8a3d5349cd50f8dea259b80b",
+    "title": "Damnation 565 [F]",
+    "artist": "ETIA. Movie: Freezer obj:Fender",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=30&event=110",
+    "url_diff": "https://www.dropbox.com/s/jdrn8bvx9em7wmd/Damnation565FFF.zip?dl=1",
+    "level": "sl9"
+  },
+  {
     "md5": "42b597e0fc9d2ad51909f774275464ae",
     "sha256": "ce3cc0d5fb4acd3924f7b2d7508bb47b02a49986a079bd747df15452e8d439a8",
     "title": "EXILE -NEMESIS-",
@@ -4057,30 +3901,12 @@
     "level": "sl9"
   },
   {
-    "md5": "5ebbef850c17df85903936df0b446034",
-    "sha256": "69f5351621c4277dd5717391a5128520b8f9ea3833eb9cab435695e95d7a555a",
-    "title": "Noblesse Gloria [Earl Grey]",
-    "artist": "ダージリン obj:toraji",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=540&event=110",
-    "url_diff": "https://stellabms.xyz/upload/5661",
-    "level": "sl9"
-  },
-  {
     "md5": "0d74abe1b55e4c7de690a956543f097b",
     "sha256": "64ed5ea231fd22112e1b5a0338882340d0671077094c35508ef080866f19dd5f",
     "title": "SHI☆A☆WA☆SE [幸]",
     "artist": "eye burn Reading: 冬乃桜, obj. w",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=226&event=116",
     "url_diff": "https://stellabms.xyz/upload/177",
-    "level": "sl9"
-  },
-  {
-    "md5": "0613e7c54f9c026d9460e106eb7db194",
-    "sha256": "9d2b8d187ff783c43e8b431295b5d2b716b2ac1d7679415d77f34260c1f9dffc",
-    "title": "The infant daughter Frandle's -Luna-",
-    "artist": "celas / selene.",
-    "url": "https://web.archive.org/web/20140612155001/http://creation-records.info/bms/c_oen_ogg.rar",
-    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/04683.zip",
     "level": "sl9"
   },
   {
@@ -4140,16 +3966,7 @@
     "title": "モリオンの姫[HARDEST]",
     "artist": "wa. /差分　赤い人",
     "url": "http://skydrive.live.com/?cid=26D9698EC1CEC044&id=26D9698EC1CEC044%21271#cid=26D9698EC1CEC044&id=26D9698EC1CEC044%21208",
-    "url_diff": "https://darksabun.club/mirror/akred/bmsfile/_morion_HARDESTf.bme",
-    "level": "sl9"
-  },
-  {
-    "md5": "447b6b0e912923da96a4e6d78f26468f",
-    "sha256": "a0b7b7d1983a028d15d6c22e0b76435aa57bba5ebffaabc7a5fa5a015485a363",
-    "title": "ルーネイトエルフ～霧の湖の物語～ [KANITHER]",
-    "artist": "9-zen obj.かに",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=27&event=129",
-    "url_diff": "https://darksabun.github.io/bceg/event/ondan9/",
+    "url_diff": "http://akred.web.fc2.com/bmsfile/_morion_HARDESTf.bme",
     "level": "sl9"
   },
   {
@@ -4159,15 +3976,6 @@
     "artist": "ATEMAK obj:Lyco",
     "url": "http://leucine.web.fc2.com/",
     "url_diff": "http://absolute.pv.land.to/uploader/upload.html",
-    "level": "sl9"
-  },
-  {
-    "md5": "1ece10286bda18b476901d2bc1a2c3ab",
-    "sha256": "7412e3eaf5eded0b63b0a6d9e0ff514f7d01b2ee84d79d7ecb9998663d564648",
-    "title": "一曲即発☆スグロイド for しりとり動画 [MANIAQ]",
-    "artist": "Yu^ta feat. 東工大アニメ研 obj:PiPiNeko",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=412&event=104",
-    "url_diff": "https://stellabms.xyz/upload/5820",
     "level": "sl9"
   },
   {
@@ -4186,15 +3994,6 @@
     "artist": "nmk feat.橘花音 Guitar:はらたま BGA:わっふゑ / selene.",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=202&event=116",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/02264.zip",
-    "level": "sl9"
-  },
-  {
-    "md5": "1701ab1174772dcac331f3cc5a68381e",
-    "sha256": "a43ceb9dfc4c3abbe596923439653988b4016b13e1618c2e02c2463a28046e45",
-    "title": "裁きの鐘 [バニラ]",
-    "artist": "ビタミンc Original: Lizst / obj:金糸雀",
-    "url": "https://venue.bmssearch.net/bms-classic/4",
-    "url_diff": "https://stellabms.xyz/upload/6216",
     "level": "sl9"
   },
   {
@@ -4234,21 +4033,21 @@
     "level": "sl10"
   },
   {
-    "md5": "d2589766b8016ddc64bad7469a081bd4",
-    "sha256": "e228369a498ea9658e93405702b845c0550eed3a133abde662ca1fa7d4dc87e9",
-    "title": "Blue Dragoon [Noble]",
-    "artist": "kanone obj:1834356",
-    "url": "httpㄴ://www1.axfc.net/uploader/C/so/161282",
-    "url_diff": "https://stellabms.xyz/upload/5891",
-    "level": "sl10"
-  },
-  {
     "md5": "0767b28a8b20a792a185761bee33940d",
     "sha256": "d13c669e1b60f7921e636c7e176442a32279c20e8f8370e2079aef4476f1975e",
     "title": "Boxel Adventure [7-1]",
     "artist": "7mai obj: udonfor",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=138&event=127",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/04156.zip",
+    "level": "sl10"
+  },
+  {
+    "md5": "aec21fd1d585fdfd67bf93fc1c5c92d9",
+    "sha256": "c153cc5c4e0e1f7842ab4484e069c521d31e4e18e979d93763c9870c0b18dd69",
+    "title": "Candy & Baguette [HARDEST]",
+    "artist": "sound piercer /差分　赤い人 illust by monicaNC & mzet:-P / obj by kireji",
+    "url": "http://skydrive.live.com/?cid=5b1100ed3d6ad60b&resid=5B1100ED3D6AD60B!148&id=5B1100ED3D6AD60B%21148",
+    "url_diff": "http://akred.web.fc2.com/bmsfile/CandyBaquette-spHARDEST.bme",
     "level": "sl10"
   },
   {
@@ -4284,15 +4083,6 @@
     "artist": "BMS Sound Team\"DJ 筆箱\" / BMS Designers\"VJ 牛乳パック\" obj:七海",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=11&event=128",
     "url_diff": "https://www.dropbox.com/s/i5vdd5i4811zvij/deathtengoq.zip?dl=1",
-    "level": "sl10"
-  },
-  {
-    "md5": "0e44e4ac3b9955124859563def40c3a4",
-    "sha256": "f2b7aa8dd5cb8a119bf3f829a10365004bc2a4da8a3d5349cd50f8dea259b80b",
-    "title": "Damnation 565 [F]",
-    "artist": "ETIA. Movie: Freezer obj:Fender",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=30&event=110",
-    "url_diff": "https://www.dropbox.com/s/jdrn8bvx9em7wmd/Damnation565FFF.zip?dl=1",
     "level": "sl10"
   },
   {
@@ -4358,20 +4148,21 @@
     "level": "sl10"
   },
   {
-    "md5": "060abd98a13dd37e0ef02db935696b80",
-    "sha256": "e38d5dcd2dd6651aa61641c1976a708c8effad82f11f8358bb3e14022c992b93",
-    "title": "Let's Go With...(TearDrop Remix)feat.Mai/重音テト[coaster]",
-    "artist": "やまだぶりん a.k.a ゲヘナアカモップ BGI:たんっっ　obj:CC",
-    "url": "https://venue.bmssearch.net/morekivotos/8",
-    "level": "sl10"
-  },
-  {
     "md5": "b1abccc7683703378fe49ebb00358399",
     "sha256": "07c00863bc9b4d114ff8dc4492124be6e7e0f26e0655a0ac19647bbcc35fad16",
     "title": "Love☆Spellcard -Luna-",
     "artist": "uma feat. ましろ / selene.",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=10&event=118",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01420.zip",
+    "level": "sl10"
+  },
+  {
+    "md5": "4f309e849386c62d56e67899bdc3a761",
+    "sha256": "36f71f08c478ca15bb8a4dfc4c1aa9d4cb14b8829f5d0cd5485fc51a3271b7b1",
+    "title": "Replica [Decadent]",
+    "artist": "Lime obj.Lapis",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&event=123&num=417",
+    "url_diff": "http://lapisbms.xyz/",
     "level": "sl10"
   },
   {
@@ -4419,12 +4210,12 @@
     "level": "sl10"
   },
   {
-    "md5": "6f238b795e94632f6efcc6e83c8a1380",
-    "sha256": "bad870d1e591a4aae773b7c78b123dc3b7c5e0f582d4e565da71989093078c34",
-    "title": "はるかぜの湊に [pendulum]",
-    "artist": "9-zen obj:potechang",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=6&event=118",
-    "url_diff": "https://stellabms.xyz/upload/3660",
+    "md5": "0e6b541eb00624458600c8c47299ce4a",
+    "sha256": "b10ab0db88e27d203a94242d615aaf355f3a3d1d07070a907018185996ff208d",
+    "title": "tinnitus [mviii]",
+    "artist": "SP-# obj:1008",
+    "url": "https://onedrive.live.com/?cid=578814ACC2BD5A74&id=578814ACC2BD5A74!140",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/02446.zip",
     "level": "sl10"
   },
   {
@@ -4486,15 +4277,6 @@
     "title": "煉情ミスティフィリア [Purgatory]",
     "artist": "Sakamiya feat.一花 mov:tolz img:ttv",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=2&event=127",
-    "level": "sl10"
-  },
-  {
-    "md5": "4c9ead215ef1d29265a83e0e90e64a45",
-    "sha256": "7ec1e56015e6dc17b7e6f9388c8138b962708a1d42f2a5e792a58da374249cd3",
-    "title": "王位継承 [Snother]",
-    "artist": "しらいし / obj:スノート",
-    "url": "https://drive.google.com/file/d/15bwYWtsg-sbdZ-SY7m-qDosJq7aYbHQ4/view",
-    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/03752.zip",
     "level": "sl10"
   },
   {
@@ -4594,14 +4376,6 @@
     "artist": "えびです obj:1008",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=489&event=133",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/05114.zip",
-    "level": "sl11"
-  },
-  {
-    "md5": "600e70059dbc902c4a8f999c35c59a40",
-    "sha256": "69b75902ff40d0be89be723fbc7092db3604b05a9a4159780f4db35664550388",
-    "title": "Day Life (Happy-Chowayo Remix!!) [麻辣2]",
-    "artist": "Warak Remixed by JURUMA",
-    "url": "https://drive.google.com/file/d/1X1wXo-ldNEEawnY9C0OsVjrQZOVBmAmc/view?usp=sharing",
     "level": "sl11"
   },
   {
@@ -4891,15 +4665,6 @@
     "level": "sl11"
   },
   {
-    "md5": "aaacaf55f87a99f832bf8ba44127f7f9",
-    "sha256": "deb6f9f51024a38e06453d150dea51939c01268cc3a3439dfa2954d1f22ed05f",
-    "title": "魔法でカエルになっちゃったみたい！ [茹でガエル]",
-    "artist": "sharkyo / obj: Mary_Sue",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=363&event=142",
-    "url_diff": "https://darksabun.github.io/Mary_Sue/",
-    "level": "sl11"
-  },
-  {
     "md5": "b53162a6ed6659406cae48612e943faf",
     "sha256": "8bb38247d45d854aa6fb5b6b07ae7ea5af2a54aff06f38ed6be642408d6a4d78",
     "title": "7SP:雪の少女-MorningDash!Mix- [EXTREME]",
@@ -5075,15 +4840,6 @@
     "artist": "D.J.Nero / selene.",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=57&event=71",
     "url_diff": "https://drive.google.com/uc?export=download&id=1cH2B29xOnPxx1LIiTo8LEv0t9FwRKJG-",
-    "level": "sl12"
-  },
-  {
-    "md5": "99bb66461525c5d4a4a591202a954436",
-    "sha256": "bb9f8c2670d9170fe130cbd2b7935b887272be591549b2600fa8042df4a13e8c",
-    "title": "Ready to Go [もちたま7]",
-    "artist": "fen obj:momochi",
-    "url": "https://drive.google.com/file/d/1yTgwN-a-wkbqa6teugOd2EojXShYSk9Z/view?usp=drive_link",
-    "url_diff": "https://stellabms.xyz/upload/4934",
     "level": "sl12"
   },
   {
@@ -5292,12 +5048,12 @@
     "level": "sl12"
   },
   {
-    "md5": "83569c8569eea8bb866d51cf4dd23585",
-    "sha256": "9f63136f6c0965954b5ad61eacf2ff66b551883088d5598c9b795195dda1908b",
+    "md5": "a3053a25cb3c319260188fff4d006350",
+    "sha256": "2014af723d742016884d9d7459e0b0914d0657e1108c49598e35c75042afd4b6",
     "title": "非徘徊主義 (-ω-)",
     "artist": "Hidingpast/さ",
     "url": "https://web.archive.org/web/20160331123858/http://nextreflection.net/hihaikai.html",
-    "url_diff": "https://web.archive.org/web/20190917071620/http://sabosabun.tank.jp/sabun/hihaikai%20sabun.zip",
+    "url_diff": "https://web.archive.org/web/20190917071620/http://sabosabun.tank.jp/",
     "level": "sl12"
   },
   {
