@@ -19686,6 +19686,13 @@
     "level": "微縦連11"
   },
   {
+    "md5": "8b01d413c3f73f51e43536e2c04e1df8",
+    "title": "アフェクション・ラヴ [魅酔]",
+    "artist": "kei_iwata 監督：KeiuO 美術監督：内村徹",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=21&event=137",
+    "level": "微縦連11"
+  },
+  {
     "md5": "78894cb9bce218a87c9295a1634914b0",
     "title": "織姫 -指姫-",
     "artist": "DJ TAKUAN 及び 佐倉アヤキ 及び obj:Keysa",
@@ -42776,6 +42783,14 @@
     "artist": "sun3 / BGA:Johnny obj:1mi",
     "url": "https://www.axfc.net/u/2673091?key=bms",
     "url_diff": "https://github.com/mi1-bm/1mi/raw/refs/heads/main/SABUN/Messier333_lich.zip",
+    "level": "連打複合8"
+  },
+  {
+    "md5": "17754293a16999ab60c7d684ac0304d4",
+    "title": "Nivalis [Solidus]",
+    "artist": "Cryo-Myosotis obj:綿貫サクヤ / BG by saka2",
+    "url": "https://manbow.nothing.sh/event/event.cgi",
+    "url_diff": "https://stellabms.xyz/upload/8641",
     "level": "連打複合8"
   },
   {

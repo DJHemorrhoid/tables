@@ -1027,6 +1027,14 @@
     "level": "Ude2"
   },
   {
+    "md5": "87c6e76cdf9be0d41e1da74b4e69978d",
+    "title": "東京Q都 [EBISU]",
+    "artist": "フーリンキャットマーク BMS:Chart_Generator obj:でっていう99",
+    "url": "https://venue.bmssearch.net/test/16",
+    "url_diff": "https://stellabms.xyz/upload/8660",
+    "level": "Ude2"
+  },
+  {
     "md5": "f4e8c66488fcee58738acd0dd0be5e31",
     "title": "東方蛇封陣 〔PSG MIX〕 [ZOI]",
     "artist": "zio obj:SUZUKAZEΛ",
@@ -2727,6 +2735,14 @@
     "artist": "freesia obj:今だけ腕で押し美",
     "url": "https://venue.bmssearch.net/genreshuffle4/52",
     "url_diff": "https://stellabms.xyz/upload/6365",
+    "level": "Ude8"
+  },
+  {
+    "md5": "c5db109c0b7b15218283517288621f11",
+    "title": "SKYLINE [EX]",
+    "artist": "DOT96 obj.うに respect for E",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=45&event=60",
+    "url_diff": "https://stellabms.xyz/upload/8696",
     "level": "Ude8"
   },
   {
