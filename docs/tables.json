@@ -1,6 +1,6 @@
 {
   "site_name": "BMS難易度表",
-  "updated_at": "2026-12-04 04:00",
+  "updated_at": "2026-12-05 04:00",
   "tables": [
     {
       "name": "sl/st",
@@ -172,9 +172,9 @@
       "slug": "slst-and-mini-jack",
       "description": "",
       "symbol": "",
-      "chart_count": 5266,
+      "chart_count": 5267,
       "folder_count": 87,
-      "updated_at": "2026-12-03 04:00",
+      "updated_at": "2026-12-05 04:00",
       "url": "./slst-and-mini-jack/",
       "header_url": "./slst-and-mini-jack/header.json"
     },
