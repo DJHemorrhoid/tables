@@ -5308,15 +5308,6 @@
     "level": "sl2"
   },
   {
-    "md5": "415c224cfdae9249d2170aae72f53868",
-    "sha256": "068a7a99eeecb44ab2fd83e85ca1e1723478089d9a3a0b63dcb3e90ce3a2986d",
-    "title": "Celestial Axes [Intermediate Drill]",
-    "artist": "nmk / わっふゑ obj:Guanacoite",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=2&event=119",
-    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/04333.zip",
-    "level": "sl2"
-  },
-  {
     "md5": "3b48a96876e3c65f9598a7ae9d95e6ba",
     "sha256": "463f50b25c49bd2a9b4e4eaa5d432dff01a8dd809f6b88449afce9be954fff72",
     "title": "Central DELAY [BEGINNER]",
@@ -6814,6 +6805,15 @@
     "artist": "ZUN remixed by LeaF Movie:Optie obj:Fender",
     "url": "http://yaruki0.sakura.ne.jp/event/ondanyugi5/impression.cgi?no=45",
     "url_diff": "http://flowermaster.web.fc2.com/",
+    "level": "sl2,乱打2"
+  },
+  {
+    "md5": "415c224cfdae9249d2170aae72f53868",
+    "sha256": "068a7a99eeecb44ab2fd83e85ca1e1723478089d9a3a0b63dcb3e90ce3a2986d",
+    "title": "Celestial Axes [Intermediate Drill]",
+    "artist": "nmk / わっふゑ obj:Guanacoite",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=2&event=119",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/04333.zip",
     "level": "sl2,乱打2"
   },
   {
