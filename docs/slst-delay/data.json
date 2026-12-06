@@ -1756,6 +1756,15 @@
     "level": "st3,dl3"
   },
   {
+    "md5": "5d68675bfefe1162be068198ee4bb249",
+    "sha256": "237f3dcb4aa0eb2d29ff1a178f8eb6e02ee9037d928af3574c0e9a2f6a7e5faf",
+    "title": "Candy & Baguette [SSjoy]",
+    "artist": "sound piercer / mov : deadblue238 illust by monicaNC & mzet:-P / obj.qodtjr",
+    "url": "https://drive.google.com/file/d/1GRZdsVGPAY2UdvtIyl4WRoiDAq6jQZ60/view?usp=drive_link",
+    "url_diff": "https://stellabms.xyz/upload/5100",
+    "level": "st3,dl3"
+  },
+  {
     "md5": "603cdd2809e952a60133e4b8cd8b015d",
     "sha256": "f888ebcb408443076aeb997807f06f2e1bbbde87c57aa88b5c59a22b7773fc59",
     "title": "Complex path(bms edit) [さぼてんのとげザ－]",
@@ -2359,6 +2368,15 @@
     "level": "st4,dl5"
   },
   {
+    "md5": "48794bd7a0b2208fa289fea1184bcc45",
+    "sha256": "beddc7231318d1c0437654b3808e5468755939ece46ca8b81993bb63f6e4e9df",
+    "title": "Moonlit Operation [ド　ン　!　!]",
+    "artist": "utzbo VS *wakadori BGA:Nao_AnD / obj:IBARAGI_YOSHIMI",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=31&event=142",
+    "url_diff": "https://stellabms.xyz/upload/4848",
+    "level": "st4,dl5"
+  },
+  {
     "md5": "61cf968ceb831b799b38a12c5b594451",
     "sha256": "d08c2ee717cdcc37dac7af6a589fc328620dd84aba7b7b8896ef467b94fc40b8",
     "title": "emergency call: Xeno [World Destroyer]",
@@ -2833,6 +2851,15 @@
     "artist": "有賀 澪 BGA:しらたき Illust:Cleome obj:SNN",
     "url": "https://drive.usercontent.google.com/download?id=1vQaWYUjteNR4GghzMs40UzzU_b-r9-VB&export=download&authuser=0",
     "url_diff": "https://stellabms.xyz/upload/5897",
+    "level": "st6,dl6"
+  },
+  {
+    "md5": "33cc31bf6d91a386699542d25135838b",
+    "sha256": "77697dde9a1e77690ed701ddd8a6dfb975fc315e0688039eff38af04dd6e677d",
+    "title": "EVERLASTING HAPPiNESS↑ [HAMUTHER↑]",
+    "artist": "psi obj:dj hamu",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=109",
+    "url_diff": "https://www.dropbox.com/s/w113s4l7k2wa2zn/EVERLASTING%20HAPPiNESS.zip?dl=1",
     "level": "st6,dl6"
   },
   {
@@ -3614,6 +3641,15 @@
     "artist": "sak feat.みゅい BGI:球根",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=120",
     "url_diff": "同梱譜面",
+    "level": "st8,dl8"
+  },
+  {
+    "md5": "3bce320da2a1b0fb7b90120c74aa7e7e",
+    "sha256": "57cbcbc3defc043739ee1ccbb0611e273fe9888d92d24ecd91208b9d6fc88332",
+    "title": "バーチャルセラピー [バーチャルアイドルにディレイで癒やされる音声]",
+    "artist": "ふぃるまーち！（CV：ちょこ＆藍月なくる＆山田じぇみ子） MV: うまるつふり ＆ 自動車 原付 obj.fuko",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=167&event=123",
+    "url_diff": "https://stellabms.xyz/upload/3080",
     "level": "st8,dl8"
   },
   {

@@ -10262,6 +10262,15 @@
     "level": "st0"
   },
   {
+    "md5": "5a0f98aa563c8ea53f4ee1e111d5a843",
+    "sha256": "ab1a313140b48d7fe68bb599b3617b080dadc42e27fe4abdf0ed8f541cd97b79",
+    "title": "村 [廃村]",
+    "artist": "カラフル・サウンズ・ポート obj:fua",
+    "url": "https://web.archive.org/web/20180316032550/http://csport.me/bms/csp_mura_bms.zip",
+    "url_diff": "https://drive.google.com/file/d/1SXVKlTrQE_ceNgWPWrx1KG5MRRA7KzF9/view",
+    "level": "st0"
+  },
+  {
     "md5": "60421a543b4bc1b08fb77f433c5c8408",
     "sha256": "e8246aacd81c5fe6a55be984b8a1c7e53b98723d876a38b58f5539967e1f22be",
     "title": "桜シロガネ妖狐伝説 -LiALIZE-",
@@ -11170,6 +11179,15 @@
     "level": "st1"
   },
   {
+    "md5": "93d74f12c961aea06dd540be72957756",
+    "sha256": "4c2e22c79f0c8d52f8f3131bdf5ff5399b5ff951687f20e546b09ef5ccd6a6cd",
+    "title": "庫の女・庫の目 本殿 [生贄]",
+    "artist": "超常案件備忘録19/XX/XX feat.分散型自律ゴーレムりむる / obj:potechang",
+    "url": "https://venue.bmssearch.net/bmstukuru2025/21",
+    "url_diff": "https://stellabms.xyz/upload/6102",
+    "level": "st1"
+  },
+  {
     "md5": "701c262f1f29dfc197c2f578321a8c39",
     "sha256": "7bc8175a218c9119de56c6e61f897ac7af3d4e265b717014062ccf2f7b0468b7",
     "title": "摩訶幻想マジトリク [SP INSANE]",
@@ -11487,6 +11505,15 @@
     "artist": "Sobrem feat.Sound piercer OBJ : 毎座",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=431&event=116",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01602.zip",
+    "level": "st2"
+  },
+  {
+    "md5": "bcc0697083414bc2612eda81e0c2ebe9",
+    "sha256": "6ac5a4d0adb2301e1fcb4a3144bdca5f4b33b5de7c4e5715c05cd517d6e12887",
+    "title": "Infinite Stars★ [Hexagon]",
+    "artist": "れおん obj.hex",
+    "url": "https://drive.usercontent.google.com/download?id=1yO41pj82vUYkcyBqkdG_tdEF1haKeUTE&export=download&authuser=0",
+    "url_diff": "https://bms.hexlataia.xyz/sabun/%E2%98%85%E2%98%851%20Infinite%20Stars%E2%98%85%20%5BHexagon%5D.zip",
     "level": "st2"
   },
   {
@@ -12949,6 +12976,14 @@
     "level": "st3"
   },
   {
+    "md5": "0f8cd06da7812e174b8fb306d7c742e7",
+    "sha256": "7af92729d0da73e87845ad7ccb9dafed14ab9d2849f9d5573a93afd39b2ad15d",
+    "title": "7colors memories [HEARTFUL]",
+    "artist": "Reku Mochizuki feat. せやかて硝酸太郎 / illust:きち BMS:Chart_Generator / obj:魔女",
+    "url": "https://venue.bmssearch.net/letsbmsedit4/23",
+    "level": "st4"
+  },
+  {
     "md5": "655f8fb4d39c28dd4abb50df24c501cc",
     "sha256": "6a38ef8e448111841949007fbe67d487a3bc477ae20ba8deacde4932ad928786",
     "title": "7x3 -Xe-",
@@ -13106,6 +13141,14 @@
     "artist": "s-don / 篠乃ちよ / obj:Criyajuh",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=336&event=83",
     "url_diff": "https://darksabun.club/mirror/absolute/uploader/up4593.zip",
+    "level": "st4"
+  },
+  {
+    "md5": "9db95f93511c953beddc072618613acf",
+    "sha256": "2baa2d797be5bfe6e1baf118f130454bb2f29abcd46e6b4cb333d83333075898",
+    "title": "Glitch&Glatch [INSANE]",
+    "artist": "LeaF Movie:Fiz / obj:potechang",
+    "url": "https://venue.bmssearch.net/bmstukuru2026/11",
     "level": "st4"
   },
   {
@@ -13530,6 +13573,15 @@
     "artist": "Micelle NSFW (obj:七海)",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=15&event=140",
     "url_diff": "https://egosa0424.github.io/sabun/simula_nanami.zip",
+    "level": "st4"
+  },
+  {
+    "md5": "f070bb2d9f6ea7e46ab6d18fc1c45cdd",
+    "sha256": "5bcb58d2e2a9f23ac424446cf9ab3018ffbd52360c1409d23781a66cf761dace",
+    "title": "スペクトラム石 [HEARTFUL]",
+    "artist": "エルリ鳥 Remixed by 農民 obj:魔女",
+    "url": "https://drive.usercontent.google.com/download?id=1ZZ-pNO-tEaIl4shYC-gTzi0hH0Nty7NQ&export=download",
+    "url_diff": "https://stellabms.xyz/upload/7842",
     "level": "st4"
   },
   {
@@ -14660,6 +14712,15 @@
     "level": "st7"
   },
   {
+    "md5": "8991b1fc2cded3a14b9312ebb83752dd",
+    "sha256": "a9e54b3f8463d00fb2c6c865463f46bd69bca89dd41d4346039410402aad0423",
+    "title": "Happico Happico -Ragnarok-",
+    "artist": "Music:しらいし / selene.",
+    "url": "https://www.dropbox.com/s/yao4h8wgr00vw3v/Happico%20Happico.zip?dl=0",
+    "url_diff": "https://stellabms.xyz/upload/358",
+    "level": "st7"
+  },
+  {
     "md5": "be419cd6812c9f4e98c5191600c8357d",
     "sha256": "6dd54addbcc912caefa23c7a1f57130ce1b730265c8d2766e7db0214366837e9",
     "title": "Hyper Fiber World Travel",
@@ -14808,6 +14869,15 @@
     "artist": "LeaF Movie:To7 / obj:saaa",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=524&event=110",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00521.zip",
+    "level": "st8"
+  },
+  {
+    "md5": "aca136187e591e8acdf43067230f3b1d",
+    "sha256": "b7e7309abaa8650f2fb14bf660191d2d3e17f963645f62978f1d72423141d47a",
+    "title": "Amnehilesie [NO FUTURE]",
+    "artist": "MisomyL obj. muscleMEN",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=362&event=123",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/02614.zip",
     "level": "st8"
   },
   {

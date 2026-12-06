@@ -1460,6 +1460,15 @@
     "level": "st3,連打複合3"
   },
   {
+    "md5": "d2c32f5486c14fc8949f6bee2a540183",
+    "sha256": "7a2265f2b6203fbed58d9d8e144617a04feeca6d9add7024a39ec6778e4b0679",
+    "title": "FIRST PROMIZE [LOST MEMORIEZ]",
+    "artist": "あとぅす feat.つゆり花鈴 BGI:りーふぱいザウルス / obj:potechang",
+    "url": "https://venue.bmssearch.net/mutualfaith3/9",
+    "url_diff": "https://stellabms.xyz/upload/5991",
+    "level": "st3,連打複合4"
+  },
+  {
     "md5": "b566416b7ded173490296f8650c07491",
     "sha256": "fe299c24c427c33ec51050c7209e2e7416ba937720465d48f5ce6fe2f652f092",
     "title": "Tiny Leda [TailSeeker]",
@@ -2592,15 +2601,6 @@
     "level": "st6,連打複合6"
   },
   {
-    "md5": "cee6ca596e55954864cab21ec8bcca96",
-    "sha256": "ed4a4add378e3bfb9972cea4e36a2c34e52887a0e7621e23a0025c2e229e34e9",
-    "title": "名もなき [HEARTFUL]",
-    "artist": "大前 司 movie:空読無 白眼 & 銹月 / obj:魔女",
-    "url": "https://venue.bmssearch.net/bmstukuru2023/37",
-    "url_diff": "https://stellabms.xyz/upload/5540",
-    "level": "st6,連打複合6"
-  },
-  {
     "md5": "5746bb34554bed4bb1e17acefb9f0420",
     "sha256": "2487b8a1fd9652414de93eececb834ec16957eb78b7df41c91d59596684c70da",
     "title": "夏の空、少女のアポリオン [Ephemeral Memories]",
@@ -2661,6 +2661,15 @@
     "artist": "イズミケイ BGA : BKANOTHER / selene.",
     "url": "https://mega.nz/folder/FNFDCQaT#wfv-iI4UuSIaGpP0oFZdtQ/file/4F9mCZ5Z",
     "url_diff": "https://stellabms.xyz/upload/1189",
+    "level": "st7,連打複合6"
+  },
+  {
+    "md5": "cee6ca596e55954864cab21ec8bcca96",
+    "sha256": "ed4a4add378e3bfb9972cea4e36a2c34e52887a0e7621e23a0025c2e229e34e9",
+    "title": "名もなき [HEARTFUL]",
+    "artist": "大前 司 movie:空読無 白眼 & 銹月 / obj:魔女",
+    "url": "https://venue.bmssearch.net/bmstukuru2023/37",
+    "url_diff": "https://stellabms.xyz/upload/5540",
     "level": "st7,連打複合6"
   },
   {
@@ -2967,6 +2976,15 @@
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=15&event=50",
     "url_diff": "https://darksabun.club/mirror/akred/baecon/dive_LASTBOSS.bme",
     "level": "st8,連打複合7"
+  },
+  {
+    "md5": "2e68c797acf6b2063bc722664a881804",
+    "sha256": "53b8b971da5de81d0c1c60fdd8690e7bf3f3b46cdde0aad96a7c3e69251486c1",
+    "title": "\"Fishpot\" [Su-9+]",
+    "artist": "Lemi. obj:И / Clodsire",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=227&event=140",
+    "url_diff": "https://stellabms.xyz/upload/2482",
+    "level": "st8,連打複合8"
   },
   {
     "md5": "21031ac1c4f700c8d22c0dda6e52159d",
