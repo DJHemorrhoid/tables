@@ -16428,6 +16428,14 @@
     "level": "乱打6"
   },
   {
+    "md5": "da90b983f89e395f517628b0a28a54cb",
+    "title": "Icicle Stinger [ZOI]",
+    "artist": "ROKINA BGA:出前 / obj:SUZUKAZEΛ",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=5&event=100",
+    "url_diff": "https://stellabms.xyz/upload/8712",
+    "level": "乱打6"
+  },
+  {
     "md5": "f102e5d2ce2b903e0b5768b3471c2897",
     "title": "In Excelsis Deo [Cantata]",
     "artist": "Lollipop obj:でっていう99",
@@ -23260,6 +23268,14 @@
     "level": "乱打10"
   },
   {
+    "md5": "6714b557e89142feff7fdfe87dd69d99",
+    "title": "GREMLIN [civilization]",
+    "artist": "kanoryo BGA:Nectoroune obj:でっていう99",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=382&event=133",
+    "url_diff": "https://stellabms.xyz/upload/8717",
+    "level": "乱打10"
+  },
+  {
     "md5": "ab0d26ec101f32a48a820f24059c7a11",
     "title": "Helianthus(Radio Edit) [Recognition]",
     "artist": "Ester obj:Siimamu",
@@ -30029,6 +30045,14 @@
     "artist": "LeaF Movie:q/stol / selene.",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=77&event=83",
     "url_diff": "http://gnqg.rosx.net/upload/upload.cgi?get=00613",
+    "level": "重発狂0"
+  },
+  {
+    "md5": "bc60cdf6385820b289079f2db8958f97",
+    "title": "Ascarise [重発狂の星]",
+    "artist": "keres obj:keres（トレーナーのすがた）",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=14&event=151",
+    "url_diff": "https://stellabms.xyz/upload/8718",
     "level": "重発狂0"
   },
   {
@@ -43523,6 +43547,14 @@
     "level": "重発狂4"
   },
   {
+    "md5": "e95019a3a9fd7c9388f930aece91256b",
+    "title": "GOODTEK [GOODSTREAM]",
+    "artist": "EBIMAYO obj.PJ",
+    "url": "https://drive.google.com/file/d/1C7W5R6WSv6LRlWFZVXpL2Z8v2zMtkYnm/view?usp=drive_link",
+    "url_diff": "https://stellabms.xyz/upload/8720",
+    "level": "重発狂4"
+  },
+  {
     "md5": "8496acc3700e2195420d37a3048010df",
     "title": "I-SSV [beyond]",
     "artist": "Lemi. obj:SNN",
@@ -45650,7 +45682,7 @@
     "sha256": "230ea727c21016214e0e736765a97a5987e118a47764333a4e382902bcebbd38",
     "title": "Andromeda [Nightmare]",
     "artist": "hurirai BGA:hrchem obj.m",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=532&event=110",
+    "url": "https://drive.google.com/file/d/1gh7uf2Lhyk7WvUhNeROg8BqjBKgtdgsB/view?usp=drive_link",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/02520.zip",
     "level": "st5,重発狂5"
   },
