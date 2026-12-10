@@ -36013,6 +36013,14 @@
     "level": "dl4"
   },
   {
+    "md5": "af433818f14f7144ea66125c9db738fb",
+    "title": "Hamigakikore [aimuther]",
+    "artist": "Nakaiankow / obj.meisaiidol",
+    "url": "https://9domu46i.com/yuruyuru/phase3.html",
+    "url_diff": "https://stellabms.xyz/upload/8736",
+    "level": "dl4"
+  },
+  {
     "md5": "6b6a24a0db41f2f5341d6689f6273d20",
     "title": "How to make 音ゲ～曲! -How to make ディレイ譜面-",
     "artist": "F Rabbeat / BMS: Nakaiankow BGA by もうり / obj:七海",
@@ -36762,14 +36770,6 @@
     "artist": "Aoi mov:出前 / obj:Criyajuh",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=495&event=142",
     "url_diff": "https://stellabms.xyz/upload/3428",
-    "level": "st4"
-  },
-  {
-    "md5": "9db95f93511c953beddc072618613acf",
-    "sha256": "2baa2d797be5bfe6e1baf118f130454bb2f29abcd46e6b4cb333d83333075898",
-    "title": "Glitch&Glatch [INSANE]",
-    "artist": "LeaF Movie:Fiz / obj:potechang",
-    "url": "https://venue.bmssearch.net/bmstukuru2026/11",
     "level": "st4"
   },
   {
@@ -38546,6 +38546,14 @@
     "artist": "45Is-m BGA:-45 / obj:七海",
     "url": "https://web.archive.org/web/20161109171334/http://www.is-m.jp/download/bme-song/[em41]gengaozo_screen_music-cdqogg.zip",
     "url_diff": "https://dl.dropboxusercontent.com/s/53znfwj568fxwel/gengaremix_nanami.zip",
+    "level": "st4,dl4"
+  },
+  {
+    "md5": "9db95f93511c953beddc072618613acf",
+    "sha256": "2baa2d797be5bfe6e1baf118f130454bb2f29abcd46e6b4cb333d83333075898",
+    "title": "Glitch&Glatch [INSANE]",
+    "artist": "LeaF Movie:Fiz / obj:potechang",
+    "url": "https://venue.bmssearch.net/bmstukuru2026/11",
     "level": "st4,dl4"
   },
   {
