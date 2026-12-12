@@ -4369,6 +4369,14 @@
     "level": "sl1,微縦連1"
   },
   {
+    "md5": "3d441fe5b3ef7f75b6576be881ce39d7",
+    "title": "Exit [DRIZZLE]",
+    "artist": "Transin obj:Keysa",
+    "url": "https://mega.nz/folder/FNFDCQaT#wfv-iI4UuSIaGpP0oFZdtQ",
+    "url_diff": "https://stellabms.xyz/upload/8744",
+    "level": "微縦連1"
+  },
+  {
     "md5": "ab3c16955efb16bfd84a8916e8268159",
     "title": "Whiteout [ADVANCED 7K]",
     "artist": "Re:gats& / BGA:5argon obj:NORI46",
@@ -27944,15 +27952,6 @@
     "level": "st2"
   },
   {
-    "md5": "96c017e393898a99000ecbd2c3ae80ac",
-    "sha256": "1f86806a3d86aa49aeea8c1bbec62ede552780a6deec45a43c8380f761cd15da",
-    "title": "Unshakable -Zen-",
-    "artist": "RiraN movie : Irelriser",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&event=110&num=192",
-    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00791.zip",
-    "level": "st2"
-  },
-  {
     "md5": "d36804be1fb7c0b0285ae2b62773878d",
     "sha256": "0ae364d45307eb1795d97a2abad24953a37dd4946675ae9f6e79b208e6f88ac8",
     "title": "Upshift -Despair & Hope-",
@@ -29067,6 +29066,15 @@
     "artist": "ohon obj:1008",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=14&event=135",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/05384.zip",
+    "level": "st2,連打複合2"
+  },
+  {
+    "md5": "96c017e393898a99000ecbd2c3ae80ac",
+    "sha256": "1f86806a3d86aa49aeea8c1bbec62ede552780a6deec45a43c8380f761cd15da",
+    "title": "Unshakable -Zen-",
+    "artist": "RiraN movie : Irelriser",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&event=110&num=192",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00791.zip",
     "level": "st2,連打複合2"
   },
   {
@@ -37599,6 +37607,13 @@
     "artist": "RNY OBJ: LuvTek",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=7&event=147",
     "url_diff": "https://stellabms.xyz/upload/5713",
+    "level": "連打複合5"
+  },
+  {
+    "md5": "af0c04f4fa844f150175e169cc8789e5",
+    "title": "Borderline -F⇔M remix- [Caffeinefree]",
+    "artist": "Ark-Z / obj:HARE",
+    "url_diff": "https://stellabms.xyz/upload/8741",
     "level": "連打複合5"
   },
   {
