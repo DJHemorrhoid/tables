@@ -8429,6 +8429,12 @@
     "level": "sl3,微縦連3"
   },
   {
+    "md5": "b16cddd6f8e015e8dcbd39be925fb13d",
+    "title": "Flicker [E]",
+    "artist": "Qga obj:Fender",
+    "level": "微縦連3"
+  },
+  {
     "md5": "a5d387d6c2896b5d5fe76637bfd59b69",
     "sha256": "e8952c0fc77bfb0f359522ba669cb220a483ef67c2432e2495f9d55fe2955875",
     "title": "\"Fishpot\" [Trial]",
@@ -13073,6 +13079,13 @@
     "level": "微縦連6"
   },
   {
+    "md5": "0eabf4e0de845049092f1d02825f6bb3",
+    "title": "LIGHTS OF AWAKENING [F]",
+    "artist": "shimizushi BGA:Black obj:Fender",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=26&event=152",
+    "level": "微縦連6"
+  },
+  {
     "md5": "4cb257bacce575e989949cf7aecf9f53",
     "title": "Lucky Like Star [yumether] ",
     "artist": "taqumi vs DG-P / obj:夢瑠 BGA:deadblue238",
@@ -14394,6 +14407,12 @@
     "artist": "牧野 obj:qfeileadh",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=350&event=149",
     "url_diff": "https://stellabms.xyz/upload/7763",
+    "level": "微縦連7"
+  },
+  {
+    "md5": "bd0e8759e479663d7e8314d2b6e1dab3",
+    "title": "Scorpion Dance [XERTHER]",
+    "artist": "litmus*/obj_xert* mov : litmus* & L.Ferdinant / obj : xert*",
     "level": "微縦連7"
   },
   {
@@ -18106,14 +18125,6 @@
     "level": "sl10,微縦連10"
   },
   {
-    "md5": "bad6674b47e14d795ee6651db9b906d7",
-    "title": "Oath:Return [Citrine]",
-    "artist": "MiKaDo feat. はらもりよしな Guitar:裸(ﾗｵｳ)王 BGA:MiKaDo Illust&obj:JURUMA",
-    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=6&event=153",
-    "url_diff": "https://stellabms.xyz/upload/8487",
-    "level": "微縦連10"
-  },
-  {
     "md5": "7d22bcb2b698dd540498e3cd900acd05",
     "title": "Prestige [your fault]",
     "artist": "litmus* obj:MOMORIA",
@@ -19681,6 +19692,14 @@
     "artist": "ohon obj:Keysa",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=139",
     "url_diff": "https://stellabms.xyz/upload/6146",
+    "level": "微縦連11"
+  },
+  {
+    "md5": "bad6674b47e14d795ee6651db9b906d7",
+    "title": "Oath:Return [Citrine]",
+    "artist": "MiKaDo feat. はらもりよしな Guitar:裸(ﾗｵｳ)王 BGA:MiKaDo Illust&obj:JURUMA",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=6&event=153",
+    "url_diff": "https://stellabms.xyz/upload/8487",
     "level": "微縦連11"
   },
   {
@@ -45983,6 +46002,13 @@
     "level": "連打複合12"
   },
   {
+    "md5": "c274d587a0172be17a98d8e11292372d",
+    "title": "ADiOS [HELL]",
+    "artist": "WhiteXoon / obj: tyrcs BMS: Star* / BGA: TARA#376 / Illust: mitaiiii + TARA#376",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=183&event=152",
+    "level": "連打複合12"
+  },
+  {
     "md5": "9f12bf3796cec916d1e0260601ff5618",
     "title": "Animation Warrior Theme [ORBIT]",
     "artist": "Nighthawk22 / BGA:MindCap and more from Geometry Dash",
@@ -46076,6 +46102,14 @@
     "artist": "enxel vs D.J.Nero",
     "url": "https://drive.google.com/file/d/12qwfeyROLDjAWMiZOJyqGVcEEk9z4isz/view?usp=drive_link",
     "url_diff": "https://stellabms.xyz/upload/8605",
+    "level": "連打複合12"
+  },
+  {
+    "md5": "3a8e90b3cdee15f1a340d80256abf78f",
+    "title": "Paraclete [成就]",
+    "artist": "LeaF / 7鍵小僧",
+    "url": "http://uploader.bms.ms/data/bof2011okfquh83/Paraclete.zip",
+    "url_diff": "https://stellabms.xyz/upload/8749",
     "level": "連打複合12"
   },
   {

@@ -29511,15 +29511,6 @@
     "level": "st1"
   },
   {
-    "md5": "93d74f12c961aea06dd540be72957756",
-    "sha256": "4c2e22c79f0c8d52f8f3131bdf5ff5399b5ff951687f20e546b09ef5ccd6a6cd",
-    "title": "庫の女・庫の目 本殿 [生贄]",
-    "artist": "超常案件備忘録19/XX/XX feat.分散型自律ゴーレムりむる / obj:potechang",
-    "url": "https://venue.bmssearch.net/bmstukuru2025/21",
-    "url_diff": "https://stellabms.xyz/upload/6102",
-    "level": "st1"
-  },
-  {
     "md5": "ae9b03394afe4d385f05b8b48a74f128",
     "sha256": "3b7b34d11bc33940fd99074e85fbbc18056bfcb90569cb8d1ec0240ff1e0fafc",
     "title": "心壊のアガルマトフィリア [despair]",
@@ -29898,6 +29889,15 @@
     "artist": "NASA respekt for F. Chopin",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=96&event=132",
     "url_diff": "同梱譜面",
+    "level": "st1,dl1"
+  },
+  {
+    "md5": "93d74f12c961aea06dd540be72957756",
+    "sha256": "4c2e22c79f0c8d52f8f3131bdf5ff5399b5ff951687f20e546b09ef5ccd6a6cd",
+    "title": "庫の女・庫の目 本殿 [生贄]",
+    "artist": "超常案件備忘録19/XX/XX feat.分散型自律ゴーレムりむる / obj:potechang",
+    "url": "https://venue.bmssearch.net/bmstukuru2025/21",
+    "url_diff": "https://stellabms.xyz/upload/6102",
     "level": "st1,dl1"
   },
   {
@@ -50077,14 +50077,6 @@
     "artist": "psi obj:dj hamu",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=3&event=109",
     "url_diff": "https://www.dropbox.com/s/w113s4l7k2wa2zn/EVERLASTING%20HAPPiNESS.zip?dl=1",
-    "level": "dl11"
-  },
-  {
-    "md5": "e6593aabc6c4ffd815425ee201e1a8de",
-    "title": "Eclair [RT]",
-    "artist": "こすもん & \"ゆ・ぽ\" obj:Reat",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=395&event=133",
-    "url_diff": "https://stellabms.xyz/upload/617",
     "level": "dl11"
   },
   {
