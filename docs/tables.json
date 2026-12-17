@@ -1,6 +1,6 @@
 {
   "site_name": "BMS難易度表",
-  "updated_at": "2026-12-17 04:01",
+  "updated_at": "2026-12-18 04:01",
   "tables": [
     {
       "name": "sl/st",
@@ -97,7 +97,7 @@
       "symbol": "",
       "chart_count": 482,
       "folder_count": 26,
-      "updated_at": "2026-12-07 04:01",
+      "updated_at": "2026-12-18 04:01",
       "url": "./slst-dens-top10/",
       "header_url": "./slst-dens-top10/header.json"
     },

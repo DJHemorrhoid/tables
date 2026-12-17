@@ -1914,15 +1914,6 @@
     "level": "sl12"
   },
   {
-    "md5": "0f02775a367c932432b0e31bb38acc3b",
-    "sha256": "c5c79e124cd049a0b3a5d3b087033e2556e14a2b0d9253c624a03b1a0b3e23d8",
-    "title": "DEATH SENTENCE [Eliminator]",
-    "artist": "kohaxy obj.Mallow♪ vs zowni",
-    "url": "https://venue.bmssearch.net/bmsshuin3/52",
-    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/05482.zip",
-    "level": "sl12"
-  },
-  {
     "md5": "9b3b8e98a362e86546551d5a16052364",
     "sha256": "423e9dee0c5859618c7601aff0c0128b4aabe3c68028a015521fb795b9160b6d",
     "title": "Daydreamer [EX]",
@@ -1992,6 +1983,15 @@
     "artist": "paraneumann obj:PhysicalWidehuman/arr:魔女",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=20&event=131",
     "url_diff": "https://drive.usercontent.google.com/u/0/uc?id=1PCLHR6w402GDy8vzIy7kyzYhxC1eIjrB&export=download",
+    "level": "sl12"
+  },
+  {
+    "md5": "c82c1fd3584b86a757601989102d1342",
+    "sha256": "e10d48f8276788c9671441ed34003051ae3448e8eda970b3e05cbb2ac5688363",
+    "title": "breakfast special [目玉焼き]",
+    "artist": "kas_0120 obj:でっていう99",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=324&event=149",
+    "url_diff": "https://stellabms.xyz/upload/7407",
     "level": "sl12"
   },
   {
