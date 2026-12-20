@@ -3929,6 +3929,15 @@
     "level": "st8"
   },
   {
+    "md5": "65907e463ec91721937ceb396980e6ae",
+    "sha256": "2e68c7218788e8b5e42e801224eead8834831a67c49a99387081c9d498c7b939",
+    "title": "GOODBOUNCE [GOODSTUDENT]",
+    "artist": "EBIMAYO 柏駅東口から徒歩10分 / obj : BAECON",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=64&event=110",
+    "url_diff": "http://akred.web.fc2.com/baecon/_goodbounceGS.bms",
+    "level": "st8"
+  },
+  {
     "md5": "335633a88892395a7a0741ffae97d496",
     "sha256": "01fb266c8af8207ea4fc594be63192ce73133819669fe3c0789cabd02b1686f7",
     "title": "Micro Hazard",
@@ -4178,6 +4187,15 @@
     "artist": "椎名まゆり / obj:Monsta",
     "url": "https://www.dropbox.com/s/8k9jv25hpd9u42n/%E6%98%9F%E5%B1%91%E3%82%A2%E3%83%9D%E3%83%88%E3%83%BC%E3%82%B7%E3%82%B9.zip?dl=0",
     "url_diff": "https://web.archive.org/web/20200306165639/http://3228monsta.web.fc2.com/",
+    "level": "st10"
+  },
+  {
+    "md5": "df3a580e6cdef7e8d88b55cd5a0f6d77",
+    "sha256": "4a5bce8656519e7336e75ac49d74100adb351d462029577bf6ffeccf6bdb5edf",
+    "title": "真言 [can you do it?]",
+    "artist": "メスガキに分からせられたい obj:IBARAGI_YOSHIMI",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=365&event=146",
+    "url_diff": "https://stellabms.xyz/upload/4493",
     "level": "st10"
   },
   {

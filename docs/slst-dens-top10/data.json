@@ -2111,12 +2111,12 @@
     "level": "st0"
   },
   {
-    "md5": "4174a088182306d0038818890b4950fc",
-    "sha256": "4a23c6109acf79664fb1c1e99e5b3b6b28ce734164049df6c8235ce2dba55c2b",
-    "title": "HAELEQUIN (・ω・)",
-    "artist": "orangentle / deadblue238/さ",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=389&event=83",
-    "url_diff": "https://web.archive.org/web/20190917071620/http://sabosabun.tank.jp/sabun/HAELEQUIN%20sabun.zip",
+    "md5": "c840aab0e204e69392b77840f0e42583",
+    "sha256": "f016442bb60490aaf5d93d9eeed6e898f39b6188cce5846715f7d6b763fe38bb",
+    "title": "Grimoire Judgment -Luna-",
+    "artist": "Namiel BGI：グーラン / selene.",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=35&event=129",
+    "url_diff": "https://stellabms.xyz/upload/551",
     "level": "st0"
   },
   {
@@ -2571,15 +2571,6 @@
     "level": "st2"
   },
   {
-    "md5": "2d2b7f8fcfbaac57e2619baab85944fb",
-    "sha256": "e16250d20ca0ebb8798953b8111538c0eff482cd122a3f5209d9f713dceadc69",
-    "title": "Dizzolve -Genocide-",
-    "artist": "Ester mov : mi / powered by cymbidium / selene.",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=56&event=116",
-    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/02202.zip",
-    "level": "st2"
-  },
-  {
     "md5": "ebfbb0fd682cdb8ce18fb6708edc5c58",
     "sha256": "0049620c66b3c0185284a5a3ccce002e348f3d750031b93dc8841b1394a3d9f0",
     "title": "Fly up to : the Sky [HEAVEN]",
@@ -2720,6 +2711,15 @@
     "artist": "ikaruga_nex obj:potechang",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=320&event=137",
     "url_diff": "https://stellabms.xyz/upload/3831",
+    "level": "st2"
+  },
+  {
+    "md5": "fce4ab21a828b371c1f2ace03983e5c5",
+    "sha256": "76348e147748023e155c2eddc190a50f1677be6fcec789e7211e48f84e97e3a7",
+    "title": "すいーつ・くえすと！ [Lovely]",
+    "artist": "YuKa feat.HALO Movie:ShakeJ / Illust:はしたかさん / obj:potechang",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=17&event=151",
+    "url_diff": "https://stellabms.xyz/upload/7623",
     "level": "st2"
   },
   {
@@ -2909,15 +2909,6 @@
     "level": "st3"
   },
   {
-    "md5": "944c170fc6c7cd3f0de9a7868aead69c",
-    "sha256": "c4fbf529cd273e6301d089ae198357b68a612764e5e66579c9868c856156aa2d",
-    "title": "STAR STREAM [Hexagon]",
-    "artist": "er obj.hex",
-    "url": "https://www.nicovideo.jp/watch/sm20083112",
-    "url_diff": "https://bms.hexlataia.xyz/tables/hexajoy.html",
-    "level": "st3"
-  },
-  {
     "md5": "643c91096f35d0622ca3446b6562865f",
     "sha256": "476784d7d78036f5abbb6462917bcfd9b1829964b098ca87efb9b49e393dc359",
     "title": "Sampling Satan [EX]",
@@ -3049,6 +3040,14 @@
     "artist": "秋山 澪 / obj:BAECON",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=44&event=65",
     "url_diff": "http://akred.web.fc2.com/baecon/_crystal-world_r_7GOD.bme",
+    "level": "st3"
+  },
+  {
+    "md5": "86bf851bf29173eff4dfed1b849580ea",
+    "sha256": "ad65b6b1f74db4d7dc764d2caf2debcd1fc62f4e1c1e2682d62bf016e62d0190",
+    "title": "水晶世界 ～Fracture～ [appreciation]",
+    "artist": "秋山 澪 / obj:ugd quoted: obj:夢瑠 / obj:BAECON",
+    "url": "https://bmssearch.net/bmses/BrQVbkmlebj3ni",
     "level": "st3"
   },
   {
@@ -3658,15 +3657,6 @@
     "level": "st6"
   },
   {
-    "md5": "7efc2c6ee70665466a602953ff016cf8",
-    "sha256": "e4c17e96d4e571cd3b041222413e24698e36aac597397ea9695fd603596b0091",
-    "title": "invidia [HEARTFUL2]",
-    "artist": "Nima obj:魔女",
-    "url": "https://venue.bmssearch.net/bmstukuru2026/17",
-    "url_diff": "https://stellabms.xyz/upload/7070",
-    "level": "st6"
-  },
-  {
     "md5": "5497cd98fc1a770a553ebe1068f8c1e9",
     "sha256": "df62b99569058d17cff15b5622dc56c257cc2cea1ab23d3faec7c25308e607c4",
     "title": "sweet pop [saccharine]",
@@ -3691,6 +3681,15 @@
     "artist": "Ino obj:1mi",
     "url": "https://bms.wrigglebug.xyz/download/%E3%82%B3%E3%82%B1%E3%82%B7%E3%83%8D%E3%82%B3%E2%98%86%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%B7%E3%82%B9.7z",
     "url_diff": "https://stellabms.xyz/upload/5522",
+    "level": "st6"
+  },
+  {
+    "md5": "a27391747e70dd7b21d7447d02b44bb3",
+    "sha256": "6277fd7964a4db1dba5e25fdbe0ed34e0568f390c75b972a211823535df12f5f",
+    "title": "シロハッコ [Solvent]",
+    "artist": "LisicA mov:出前 illust:Orphee obj:Block",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=301&event=146",
+    "url_diff": "https://stellabms.xyz/upload/4553",
     "level": "st6"
   },
   {
@@ -3836,12 +3835,12 @@
     "level": "st7"
   },
   {
-    "md5": "469051bce648831d8bbd067d2593fc71",
-    "sha256": "d10d57a505a767a6288fcf31ea94116be7a2c30f59c662804869720b50726a36",
-    "title": "neo tinnitus [ROAR]",
-    "artist": "SP-# remixed by LeaF obj:tsukisaka",
-    "url": "https://venue.bmssearch.net/bmstukuru2024/9",
-    "url_diff": "https://stellabms.xyz/upload/3890",
+    "md5": "0d5fd8088b6b31c61e15c426f52a5e96",
+    "sha256": "e93e09f4951a8937adf8b4175f834df8d44096270591303a4b95dd3d044310fb",
+    "title": "dreamy traveler [robo]",
+    "artist": "ノア / ガチ押しロボ",
+    "url": "https://web.archive.org/web/20071120113335/http://www.bisuke.biz/~mikodjhiro/b_hpy/dreamy_traveler_ogg.rar",
+    "url_diff": "https://stellabms.xyz/upload/4031",
     "level": "st7"
   },
   {
@@ -3994,6 +3993,15 @@
     "artist": "ATEMAK / `o' / re:obj.shadow",
     "url": "https://leucine.web.fc2.com/",
     "url_diff": "https://stellabms.xyz/upload/2520",
+    "level": "st8"
+  },
+  {
+    "md5": "52141bf20d13bab273ca6d56c8127877",
+    "sha256": "0c721bd59d61667d7e80dc1a164262218f8f240d7edc4b514df28d287987087c",
+    "title": "八大地獄邪魂転生狂葬散火歌 [夜刃衣]",
+    "artist": "さかみりと / OBJ:O img:しぐれぷに子",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=35&event=116",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01067.zip",
     "level": "st8"
   },
   {
@@ -4163,6 +4171,14 @@
     "artist": "er obj:Guanacoite",
     "url": "https://dropbox.bms.ms/u/28765267/er_new-earth.zip",
     "url_diff": "https://stellabms.xyz/upload/3835",
+    "level": "st10"
+  },
+  {
+    "md5": "f045fc80eec111998ed6675e4549f42b",
+    "sha256": "edf564769772898fec2d4ad1582d7381ae08c951e988d78060cfeddf4bc7ab5b",
+    "title": "八大地獄邪魂転生狂葬散火歌 [亜那坐阿]",
+    "artist": "さかみりと img:しぐれぷに子",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=35&event=116",
     "level": "st10"
   },
   {

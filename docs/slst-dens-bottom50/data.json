@@ -11021,15 +11021,6 @@
     "level": "st0"
   },
   {
-    "md5": "961618e954a9d2e870af548fce62c55f",
-    "sha256": "376f016eddf6d08c7205e170be3841b56f49a020740cc0c34996b0d207845f2d",
-    "title": "情熱の大阪",
-    "artist": "morigasigeru obj.hex",
-    "url": "http://web.archive.org/web/20070216150851/http://page.freett.com/mekurumeku/bms.html",
-    "url_diff": "http://bms.hexlataia.xyz/tables/hexajoy.html",
-    "level": "st0"
-  },
-  {
     "md5": "15bd36c4be42be1e040ce7225e47e043",
     "sha256": "ff29b6cc3d7a4b952adbbb8955f5f9b6aeab6cb822cb5a19e77742224ae366e3",
     "title": "明日をけっとばせ！ [指でぶっつぶせ！]",
@@ -15216,6 +15207,15 @@
     "level": "st4"
   },
   {
+    "md5": "85335306ad3b5f6996b4ea1a8eef2635",
+    "sha256": "e77de30a3135434ce2d8b934a2fd714bd97e1040ef6c43929ad2d88396a4014a",
+    "title": "Childie Sharp [Turbocharged]",
+    "artist": "nmk/かなえゆめ/obj:potechang",
+    "url": "https://colosseo.nekokan.dyndns.info/c02_shuffle/detail.php?n=41",
+    "url_diff": "https://stellabms.xyz/upload/4878",
+    "level": "st4"
+  },
+  {
     "md5": "7bd556ed20eb9f2d5d85331a6f9d3534",
     "sha256": "d47e6ee740ea6b6123753619dc1ede7dec715439cee3a1c961a8dbbe016a18ad",
     "title": "Chronomia -Nemesis-",
@@ -17561,6 +17561,15 @@
     "level": "st6"
   },
   {
+    "md5": "eaa749cc5f20ab45ff5a98520d8dbac3",
+    "sha256": "f55bf96b0d81ad5c591bdb05db945a2d3b39f66a65749031b1e1cd763f74f880",
+    "title": "Demon's Roar [MYTH]",
+    "artist": "鬼方カヨコ arrange&bms:BLACK DEATH POISON / illust:天雨アコ / obj.fuko",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=370&event=142",
+    "url_diff": "https://stellabms.xyz/upload/3349",
+    "level": "st6"
+  },
+  {
     "md5": "8b4e2dc22e5f577e96cd2bb814ede3dd",
     "sha256": "977a2e9e24138ef81587f6d08fc81fd3bb19272a979e02fd63553084561a82c9",
     "title": "Dispire///Hope -Xe-",
@@ -18430,6 +18439,15 @@
     "title": "Corgito Ergosum [SP PERIOD]",
     "artist": "Raimukun movie:Inukoro / obj:LuvTek",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=52&event=146",
+    "level": "st7"
+  },
+  {
+    "md5": "3d11c9917491f3f27c7bfee53291c404",
+    "sha256": "12214f7d419efd43b0bb82e52ba11ec541dd9611e78b3bb9895c5f4407351151",
+    "title": "Curse of the crimson [HEARTLESS]",
+    "artist": "鈎兎(KagiUsagi) obj:魔女",
+    "url": "https://bmssearch.net/bmses/oon1iVDc-TovTo",
+    "url_diff": "https://drive.usercontent.google.com/u/0/uc?id=1IH7SHNzAwYKCgxMP3Q9p7t69Qj8WiXqc&export=download",
     "level": "st7"
   },
   {
@@ -19598,6 +19616,15 @@
     "level": "st8"
   },
   {
+    "md5": "275affeeb7f434ea721f5af639cc5f62",
+    "sha256": "342294641b9f1d87fc44249e3619ebfb1e971141d8f79fe2d45f5178ea9f08d8",
+    "title": "花鳥風月 [百鬼夜行連合学院]",
+    "artist": "Phorni obj:TAKANASHI_HOSHINO",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=364&event=83",
+    "url_diff": "https://stellabms.xyz/upload/5570",
+    "level": "st8"
+  },
+  {
     "md5": "d54adbb688c55cef07571c29de98c6ce",
     "sha256": "58e490a840597861602e72edc9c8e9b069a548409097d6d1fd41c7ed9755cd2c",
     "title": "\"Fishpot\"",
@@ -20240,6 +20267,15 @@
     "level": "st10"
   },
   {
+    "md5": "b08f18bb57f68c8e44da738adeadeaa6",
+    "sha256": "dba86afec617e426f767bf57ea431653783713f47c7046b1460ef0b1b0904960",
+    "title": "Quota  -Falsen-",
+    "artist": "Zris & Eurico obj : Milkous",
+    "url": "https://drive.google.com/file/d/1-bjVl4yz6EgOkE2KRDB-_73QLWxYkDcX/view?usp=drive_link",
+    "url_diff": "https://onedrive.live.com/?authkey=%21AGZePJr%5FLRrydzg&id=6A58DD88BD7062C4%21210&cid=6A58DD88BD7062C4",
+    "level": "st10"
+  },
+  {
     "md5": "31b0858a2318f69293def3f3402c4734",
     "sha256": "929b066241bf904b2d91257c021c089c57c56266b9a91a33ae9845aaa5fcee0a",
     "title": "Radiata [Acheron]",
@@ -20361,6 +20397,15 @@
     "artist": "メスガキに分からせられたい obj:IBARAGI_YOSHIMI",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=365&event=146",
     "url_diff": "https://stellabms.xyz/upload/4493",
+    "level": "st10"
+  },
+  {
+    "md5": "f52169456a1eaf2d335421c81cd1992f",
+    "sha256": "251b26a1ad9e435d40766191ffb512685950c1bc968705db890fc448d4b068b9",
+    "title": "黒黒 [C ball]",
+    "artist": "MITCH DOWNVELL obj. 崟崟",
+    "url": "https://venue.bmssearch.net/bmskanji2/25",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/06289.zip",
     "level": "st10"
   },
   {

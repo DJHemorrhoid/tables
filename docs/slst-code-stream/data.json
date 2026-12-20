@@ -7817,15 +7817,6 @@
     "level": "st0,重発狂0"
   },
   {
-    "md5": "4174a088182306d0038818890b4950fc",
-    "sha256": "4a23c6109acf79664fb1c1e99e5b3b6b28ce734164049df6c8235ce2dba55c2b",
-    "title": "HAELEQUIN (・ω・)",
-    "artist": "orangentle / deadblue238/さ",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=389&event=83",
-    "url_diff": "https://web.archive.org/web/20190917071620/http://sabosabun.tank.jp/sabun/HAELEQUIN%20sabun.zip",
-    "level": "st0,重発狂0"
-  },
-  {
     "md5": "28d43d02b22a9bd755b8269a7d7cd497",
     "sha256": "1dfe776b7d902c3ff2144083f8704e9c781cdb9de6417e94bb93a6bddbaf134f",
     "title": "Harder Experience [yumether]",
@@ -8425,6 +8416,15 @@
     "artist": "メアリー/差分 赤い人",
     "url": "https://drive.google.com/file/d/1aw9jpEIp__UcR-Llw9OdutRQ5c09E4u5/view?usp=drive_link",
     "url_diff": "https://darksabun.club/mirror/akred/bmsfile/ArtificialRose-INFERNOf.bms",
+    "level": "st1,重発狂0"
+  },
+  {
+    "md5": "4174a088182306d0038818890b4950fc",
+    "sha256": "4a23c6109acf79664fb1c1e99e5b3b6b28ce734164049df6c8235ce2dba55c2b",
+    "title": "HAELEQUIN (・ω・)",
+    "artist": "orangentle / deadblue238/さ",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=389&event=83",
+    "url_diff": "https://web.archive.org/web/20190917071620/http://sabosabun.tank.jp/sabun/HAELEQUIN%20sabun.zip",
     "level": "st1,重発狂0"
   },
   {
@@ -10334,6 +10334,15 @@
     "level": "st2,重発狂2"
   },
   {
+    "md5": "fce4ab21a828b371c1f2ace03983e5c5",
+    "sha256": "76348e147748023e155c2eddc190a50f1677be6fcec789e7211e48f84e97e3a7",
+    "title": "すいーつ・くえすと！ [Lovely]",
+    "artist": "YuKa feat.HALO Movie:ShakeJ / Illust:はしたかさん / obj:potechang",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=17&event=151",
+    "url_diff": "https://stellabms.xyz/upload/7623",
+    "level": "st2,重発狂2"
+  },
+  {
     "md5": "415ca7868e3d064f208e033f1aa5193e",
     "sha256": "53a73b935ebae02b5ad6e3b83ee080894aa19adc0fca884ddbeada15fbbd0b43",
     "title": "ようこそジャパリパークへ -KCG Mix- [ゴリラのフレンズ]",
@@ -11462,6 +11471,15 @@
     "artist": "秋山 澪 / obj:BAECON",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=44&event=65",
     "url_diff": "http://akred.web.fc2.com/baecon/_crystal-world_r_7GOD.bme",
+    "level": "st3,重発狂3"
+  },
+  {
+    "md5": "86bf851bf29173eff4dfed1b849580ea",
+    "sha256": "ad65b6b1f74db4d7dc764d2caf2debcd1fc62f4e1c1e2682d62bf016e62d0190",
+    "title": "水晶世界 ～Fracture～ [appreciation]",
+    "artist": "秋山 澪 / obj:ugd quoted: obj:夢瑠 / obj:BAECON",
+    "url": "https://bmssearch.net/bmses/BrQVbkmlebj3ni",
+    "url_diff": "https://stellabms.xyz/upload/7856",
     "level": "st3,重発狂3"
   },
   {
@@ -12911,6 +12929,15 @@
     "level": "st5,重発狂6"
   },
   {
+    "md5": "fc94b3ec607ce3fb9ebf9a79c00e988e",
+    "sha256": "9d34f5de28fd396d626462bee81f9b8b4276a207a22a7fdc6e56d6d809640fc7",
+    "title": "泡沫のセイレーン [Sargasso]",
+    "artist": "Roise feat.高城みよ / obj:potechang",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=23&event=152",
+    "url_diff": "https://stellabms.xyz/upload/8565",
+    "level": "st5,重発狂6"
+  },
+  {
     "md5": "b1f6eba3617d87275ff6d42c1fa3493a",
     "sha256": "7f74158d2803613fc93613803605cef312dc2dc7178d2ec6919af4b427d92a4a",
     "title": "\"Fishpot\" [Su-9]",
@@ -13638,6 +13665,15 @@
     "level": "st7,重発狂7"
   },
   {
+    "md5": "21dc00f8ad6648af1b29979beb467432",
+    "sha256": "e4d4c64a7c701fc3807b5358aba99dae343b30a72dc0195bd024358b6e3358ed",
+    "title": "Sunlit Scenery [OVERTURE]",
+    "artist": "RNY BGA:斗湖 / obj:Criyajuh",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=140&event=152",
+    "url_diff": "https://stellabms.xyz/upload/8419",
+    "level": "st7,重発狂7"
+  },
+  {
     "md5": "1881b6cda7e1363acc8d557a723b7735",
     "sha256": "cdb84f183d1e43a5f117565eafe12e14624d54ba87ec6679d32d51d80c8014b6",
     "title": "Titanomaquia[MAPLE]",
@@ -14328,6 +14364,15 @@
     "artist": "TamaDo / Ondajoy",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=85&event=115",
     "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00949.zip",
+    "level": "st10,重発狂10"
+  },
+  {
+    "md5": "97d6604b91dc83f1ce278515449610d1",
+    "sha256": "ff1e19f2b863db36a2c382d58ce66ba1d4005785bc61aeecb097925005646363",
+    "title": "リクロスフェイト [Distress]",
+    "artist": "あとぅす BGI:りーふぱいザウルス / obj.TBJ",
+    "url": "https://venue.bmssearch.net/bmstukuru2023/23",
+    "url_diff": "https://stellabms.xyz/upload/2572",
     "level": "st10,重発狂10"
   },
   {

@@ -5095,14 +5095,6 @@
     "level": "st0"
   },
   {
-    "md5": "ec52fc7af042a9fb92166a8aa7efc92a",
-    "sha256": "0f96a532ef8b186b2ceb06a98eddb9d7303a1bc64cdc5fd30d5b02de71374b3b",
-    "title": "Banned (Radio Edit) [Insane]",
-    "artist": "Lennon",
-    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=15&event=121",
-    "level": "st0"
-  },
-  {
     "md5": "16d093e99822d1bc7bdc8a0f79c2ec9c",
     "sha256": "61a769b73abae01347570a1e1c188b10afb1489c9f421e98bedd9dfbdf3717b7",
     "title": "Catalinesie [Lunatic]",
@@ -7648,6 +7640,15 @@
     "level": "st4"
   },
   {
+    "md5": "85335306ad3b5f6996b4ea1a8eef2635",
+    "sha256": "e77de30a3135434ce2d8b934a2fd714bd97e1040ef6c43929ad2d88396a4014a",
+    "title": "Childie Sharp [Turbocharged]",
+    "artist": "nmk/かなえゆめ/obj:potechang",
+    "url": "https://colosseo.nekokan.dyndns.info/c02_shuffle/detail.php?n=41",
+    "url_diff": "https://stellabms.xyz/upload/4878",
+    "level": "st4"
+  },
+  {
     "md5": "7bd556ed20eb9f2d5d85331a6f9d3534",
     "sha256": "d47e6ee740ea6b6123753619dc1ede7dec715439cee3a1c961a8dbbe016a18ad",
     "title": "Chronomia -Nemesis-",
@@ -7821,14 +7822,6 @@
     "title": "LAST PROPOZE [Farewell]",
     "artist": "あとぅす feat.橘花音 BGI:りーふぱいザウルス obj : BAECON",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=124&event=133",
-    "level": "st4"
-  },
-  {
-    "md5": "4cae94c0cab5d4e1e811916e89c50db2",
-    "sha256": "83cf40e8fffe784b4313571ab21b800b06f714b15994e4565ff4ec5715880e73",
-    "title": "Lebensumlauf [BEHEMOTH]",
-    "artist": "UnLimited (Ural vs. Lian) BGA:SELDO",
-    "url": "https://event.yaruki0.net/VSevent/impression/29",
     "level": "st4"
   },
   {
@@ -9542,6 +9535,15 @@
     "level": "st8"
   },
   {
+    "md5": "01980244cfcf5622cbe94db2043d22d7",
+    "sha256": "03fcf6c2013ab2c0ae0219d441ad2865897423c0001f4e801eec796fa331642c",
+    "title": "AVEMARIA [Last Fragment]",
+    "artist": "Kamisys mov edit. UYEAH obj.И",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=380&event=149",
+    "url_diff": "https://stellabms.xyz/upload/6634",
+    "level": "st8"
+  },
+  {
     "md5": "4dc33afda02f2e2e31835e5b099c494e",
     "sha256": "dfc4870839f53743f5f0ab1e7af9e1dc08e2deb2908d9ee40f70088f6814c390",
     "title": "Ascension to Heaven [Firmament]",
@@ -10110,6 +10112,15 @@
     "artist": "tarolabo/さ",
     "url": "http://ofuton.tk/tarolabo/",
     "url_diff": "https://web.archive.org/web/20190917071620/http://sabosabun.tank.jp/",
+    "level": "st10"
+  },
+  {
+    "md5": "2bf4254b837aac7e71848177770f7fc5",
+    "sha256": "93cf9cec0daec39c52c6c763c2bb89d89c16a13f57d352edf8ce538d53516ec3",
+    "title": "Fleeing Sunlight [High]",
+    "artist": "おみー / obj.TBJ",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=103&event=140",
+    "url_diff": "https://stellabms.xyz/upload/2753",
     "level": "st10"
   },
   {
