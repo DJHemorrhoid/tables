@@ -1,6 +1,6 @@
 {
   "site_name": "BMS難易度表",
-  "updated_at": "2026-12-21 04:01",
+  "updated_at": "2026-12-22 04:01",
   "tables": [
     {
       "name": "sl/st",
@@ -18,9 +18,9 @@
       "slug": "ude-arm",
       "description": "ウーデオシ小学校難易度表+腕ガチ難易度表",
       "symbol": "",
-      "chart_count": 1395,
+      "chart_count": 1396,
       "folder_count": 28,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-22 04:01",
       "url": "./ude-arm/",
       "header_url": "./ude-arm/header.json"
     },
@@ -183,9 +183,9 @@
       "slug": "slst-and-arm",
       "description": "",
       "symbol": "",
-      "chart_count": 5601,
+      "chart_count": 5602,
       "folder_count": 100,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-22 04:01",
       "url": "./slst-and-arm/",
       "header_url": "./slst-and-arm/header.json"
     },
