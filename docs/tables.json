@@ -1,15 +1,15 @@
 {
   "site_name": "BMS難易度表",
-  "updated_at": "2026-12-22 04:01",
+  "updated_at": "2026-12-23 21:02",
   "tables": [
     {
       "name": "sl/st",
       "slug": "slst",
       "description": "Satellite+Stella",
       "symbol": "",
-      "chart_count": 4901,
+      "chart_count": 4894,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst/",
       "header_url": "./slst/header.json"
     },
@@ -29,9 +29,9 @@
       "slug": "delay",
       "description": "Delay小学校難易度表+ディレイjoy",
       "symbol": "",
-      "chart_count": 1556,
+      "chart_count": 1557,
       "folder_count": 52,
-      "updated_at": "2026-12-17 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./delay/",
       "header_url": "./delay/header.json"
     },
@@ -40,9 +40,9 @@
       "slug": "slst-code-stream",
       "description": "",
       "symbol": "",
-      "chart_count": 1619,
+      "chart_count": 1612,
       "folder_count": 53,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-code-stream/",
       "header_url": "./slst-code-stream/header.json"
     },
@@ -53,7 +53,7 @@
       "symbol": "",
       "chart_count": 385,
       "folder_count": 37,
-      "updated_at": "2026-12-15 04:00",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-mini-jack/",
       "header_url": "./slst-mini-jack/header.json"
     },
@@ -64,7 +64,7 @@
       "symbol": "",
       "chart_count": 695,
       "folder_count": 46,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-arm/",
       "header_url": "./slst-arm/header.json"
     },
@@ -75,7 +75,7 @@
       "symbol": "",
       "chart_count": 498,
       "folder_count": 60,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-delay/",
       "header_url": "./slst-delay/header.json"
     },
@@ -86,7 +86,7 @@
       "symbol": "",
       "chart_count": 1828,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-only/",
       "header_url": "./slst-only/header.json"
     },
@@ -95,9 +95,9 @@
       "slug": "slst-dens-top10",
       "description": "",
       "symbol": "",
-      "chart_count": 484,
+      "chart_count": 483,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-dens-top10/",
       "header_url": "./slst-dens-top10/header.json"
     },
@@ -108,7 +108,7 @@
       "symbol": "",
       "chart_count": 1186,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-dens-top25/",
       "header_url": "./slst-dens-top25/header.json"
     },
@@ -117,9 +117,9 @@
       "slug": "slst-dens-top50",
       "description": "",
       "symbol": "",
-      "chart_count": 2360,
+      "chart_count": 2358,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-dens-top50/",
       "header_url": "./slst-dens-top50/header.json"
     },
@@ -128,9 +128,9 @@
       "slug": "slst-dens-bottom50",
       "description": "",
       "symbol": "",
-      "chart_count": 2360,
+      "chart_count": 2358,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-dens-bottom50/",
       "header_url": "./slst-dens-bottom50/header.json"
     },
@@ -141,7 +141,7 @@
       "symbol": "",
       "chart_count": 1186,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-dens-bottom25/",
       "header_url": "./slst-dens-bottom25/header.json"
     },
@@ -150,9 +150,9 @@
       "slug": "slst-dens-bottom10",
       "description": "",
       "symbol": "",
-      "chart_count": 484,
+      "chart_count": 483,
       "folder_count": 26,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-dens-bottom10/",
       "header_url": "./slst-dens-bottom10/header.json"
     },
@@ -163,7 +163,7 @@
       "symbol": "",
       "chart_count": 6424,
       "folder_count": 105,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-and-code-stream/",
       "header_url": "./slst-and-code-stream/header.json"
     },
@@ -172,9 +172,9 @@
       "slug": "slst-and-mini-jack",
       "description": "",
       "symbol": "",
-      "chart_count": 5324,
+      "chart_count": 5317,
       "folder_count": 89,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-and-mini-jack/",
       "header_url": "./slst-and-mini-jack/header.json"
     },
@@ -183,9 +183,9 @@
       "slug": "slst-and-arm",
       "description": "",
       "symbol": "",
-      "chart_count": 5602,
+      "chart_count": 5595,
       "folder_count": 100,
-      "updated_at": "2026-12-22 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-and-arm/",
       "header_url": "./slst-and-arm/header.json"
     },
@@ -194,9 +194,9 @@
       "slug": "slst-and-delay",
       "description": "",
       "symbol": "",
-      "chart_count": 5959,
+      "chart_count": 5953,
       "folder_count": 138,
-      "updated_at": "2026-12-21 04:01",
+      "updated_at": "2026-12-23 21:02",
       "url": "./slst-and-delay/",
       "header_url": "./slst-and-delay/header.json"
     }

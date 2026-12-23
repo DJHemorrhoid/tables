@@ -809,15 +809,6 @@
     "level": "sl3"
   },
   {
-    "md5": "e4dd9fc8efd6052390393e3616439066",
-    "sha256": "5c636b07ba9f261db39f7fbfbf1cdd53f0d134177faec44c4258995125967098",
-    "title": "APOLLON [Birther]",
-    "artist": "sun3 obj by Nuclein",
-    "url": "https://web.archive.org/web/20190330075243/http://www.geocities.jp/sun3_bms/apollon_bms.rar",
-    "url_diff": "https://venue.bmssearch.net/ssss_free/3",
-    "level": "sl4"
-  },
-  {
     "md5": "1950f0e6809f704ac5ec63969ae24f9f",
     "sha256": "8ee0ac735f9a78335908c77607961ba0fec81a3edafe7879df48c014290a7d87",
     "title": "Amethyst Moon -Pure White Crystal-",
@@ -944,6 +935,15 @@
     "title": "dreamy traveler [insane]",
     "artist": "twinkle citrus obj. w",
     "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=128&event=142",
+    "level": "sl4"
+  },
+  {
+    "md5": "ae5d009857fd0c46bb64e2affb603970",
+    "sha256": "ca0d207b35f0e3081adced017deb5f954dd3f207f98414a7791bb39ae32356a5",
+    "title": "あい☆こんぷりーと -Hope-",
+    "artist": "ねこみりん feat.小宮真央 Movie: 石王マサト / obj:七海",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=34&event=84",
+    "url_diff": "https://egosa0424.github.io/sabun/aiko_nanami.zip",
     "level": "sl4"
   },
   {
@@ -2567,7 +2567,7 @@
     "title": "Berry Go!! [Other]",
     "artist": "Freezer feat. 妃苺 obj:Omino",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=23&event=116",
-    "url_diff": "http://gnqg.rosx.net/upload/?pg=0",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01976.zip",
     "level": "st2"
   },
   {
@@ -3043,14 +3043,6 @@
     "level": "st3"
   },
   {
-    "md5": "86bf851bf29173eff4dfed1b849580ea",
-    "sha256": "ad65b6b1f74db4d7dc764d2caf2debcd1fc62f4e1c1e2682d62bf016e62d0190",
-    "title": "水晶世界 ～Fracture～ [appreciation]",
-    "artist": "秋山 澪 / obj:ugd quoted: obj:夢瑠 / obj:BAECON",
-    "url": "https://bmssearch.net/bmses/BrQVbkmlebj3ni",
-    "level": "st3"
-  },
-  {
     "md5": "f5114077ded4168d255c7f0e24ff21f1",
     "sha256": "89a724454a98aaf13d635a2ffb1380925cbe25789fb78adfb62c827a5554ba7c",
     "title": "温泉大作戦 [温泉卵]",
@@ -3136,7 +3128,7 @@
     "title": "Blooming Jump! [Maneuver]",
     "artist": "卯月 改",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=5&event=109",
-    "url_diff": "http://gnqg.rosx.net/upload/",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01594.zip",
     "level": "st4"
   },
   {
@@ -3297,7 +3289,7 @@
     "title": "スーパーイザナギオブジェクト [Other]",
     "artist": "er obj:Omino",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=52&event=102",
-    "url_diff": "http://gnqg.rosx.net/upload/",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00859.zip",
     "level": "st4"
   },
   {
@@ -3760,7 +3752,7 @@
     "title": "Black Lotus [Other]",
     "artist": "wa. / 百舌谷 obj:Omino",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=138&event=110",
-    "url_diff": "http://gnqg.rosx.net/upload/",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00187.zip",
     "level": "st7"
   },
   {
@@ -3804,7 +3796,7 @@
     "title": "Hypertext Transfer Protocol [Other]",
     "artist": "EXCITECH obj:Omino",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=353&event=83",
-    "url_diff": "http://gnqg.rosx.net/upload/",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00191.zip",
     "level": "st7"
   },
   {
